@@ -1,0 +1,102 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S5; cached recordings",
+  "windows": 13875,
+  "features": "same supplied 50 per-window features",
+  "classifier": "same supplied 200-tree Random Forest, seed 0; only class_weight setting differs",
+  "class_weight_settings": {
+    "unweighted": "none",
+    "balanced": "balanced"
+  },
+  "validation": {
+    "within_subject": "GroupKFold by repetition, separately within each subject",
+    "new_subject": "LeaveOneGroupOut by subject",
+    "scoring": "macro-F1 calculated over held-out predictions; per-subject mean and spread reported"
+  },
+  "results": {
+    "within_subject": {
+      "unweighted": {
+        "pooled_macro_f1": 0.7812244450873179,
+        "mean_subject_macro_f1": 0.7865711206114365,
+        "sd_subject_macro_f1": 0.04731787035178323,
+        "subject_macro_f1_range": [
+          0.7424873939772024,
+          0.8771305240780163
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.7810622516016422,
+          "S2": 0.7756018234266003,
+          "S3": 0.8771305240780163,
+          "S4": 0.7424873939772024,
+          "S5": 0.7565736099737211
+        }
+      },
+      "balanced": {
+        "pooled_macro_f1": 0.7829494221376231,
+        "mean_subject_macro_f1": 0.7881876073407602,
+        "sd_subject_macro_f1": 0.049138814842535856,
+        "subject_macro_f1_range": [
+          0.7419057176622953,
+          0.882578541956384
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.7810701501404193,
+          "S2": 0.7757739060613176,
+          "S3": 0.882578541956384,
+          "S4": 0.7419057176622953,
+          "S5": 0.7596097208833849
+        }
+      },
+      "balanced_minus_unweighted_mean_subject_macro_f1": 0.001616486729323685,
+      "per_subject_delta_balanced_minus_unweighted": {
+        "S1": 7.898538777029174e-06,
+        "S2": 0.00017208263471724106,
+        "S3": 0.005448017878367684,
+        "S4": -0.0005816763149071313,
+        "S5": 0.003036110909663714
+      }
+    },
+    "new_subject": {
+      "unweighted": {
+        "pooled_macro_f1": 0.1926274660430016,
+        "mean_subject_macro_f1": 0.16223855801615167,
+        "sd_subject_macro_f1": 0.036786884135896605,
+        "subject_macro_f1_range": [
+          0.09711026437528507,
+          0.21052457770687094
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.21052457770687094,
+          "S2": 0.09711026437528507,
+          "S3": 0.1755617828014948,
+          "S4": 0.16182555874333396,
+          "S5": 0.16617060645377354
+        }
+      },
+      "balanced": {
+        "pooled_macro_f1": 0.1905931964207798,
+        "mean_subject_macro_f1": 0.15787110100622262,
+        "sd_subject_macro_f1": 0.038530865264012316,
+        "subject_macro_f1_range": [
+          0.09314783672796695,
+          0.20941083363917598
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.20941083363917598,
+          "S2": 0.09314783672796695,
+          "S3": 0.1788972705350328,
+          "S4": 0.16118993474648882,
+          "S5": 0.14670962938244855
+        }
+      },
+      "balanced_minus_unweighted_mean_subject_macro_f1": -0.004367457009929049,
+      "per_subject_delta_balanced_minus_unweighted": {
+        "S1": -0.0011137440676949606,
+        "S2": -0.00396242764731812,
+        "S3": 0.003335487733538006,
+        "S4": -0.000635623996845136,
+        "S5": -0.019460977071324992
+      }
+    }
+  },
+  "interpretation_note": "Macro-F1 gives each gesture class equal weight in the score. This tests the weighting option; it does not change the number of training examples."
+}

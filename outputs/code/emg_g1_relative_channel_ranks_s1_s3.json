@@ -1,0 +1,128 @@
+{
+  "gesture": "g01",
+  "subjects": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "comparison": "Each subject's ten mean calibrated relative activation shares are plotted in original channel order; no across-subject average, sorting, or alignment is performed.",
+  "calibration": "per-channel RMS from repetitions 1-2; gesture profiles average repetitions 3-10",
+  "rankings": {
+    "S1": {
+      "channels_high_to_low": [
+        9,
+        10,
+        5,
+        3,
+        2,
+        7,
+        8,
+        6,
+        4,
+        1
+      ],
+      "relative_activation_percent_high_to_low": [
+        19.90548063640219,
+        15.403991960060548,
+        13.711393805985828,
+        12.614302823060036,
+        12.248303000524233,
+        7.707912354054547,
+        6.536191750478617,
+        4.805266677771648,
+        4.720320042250909,
+        2.3468369494114634
+      ],
+      "rank_by_channel": {
+        "ch1": 10,
+        "ch2": 5,
+        "ch3": 4,
+        "ch4": 9,
+        "ch5": 3,
+        "ch6": 8,
+        "ch7": 6,
+        "ch8": 7,
+        "ch9": 1,
+        "ch10": 2
+      }
+    },
+    "S2": {
+      "channels_high_to_low": [
+        3,
+        2,
+        9,
+        6,
+        8,
+        4,
+        10,
+        1,
+        5,
+        7
+      ],
+      "relative_activation_percent_high_to_low": [
+        22.4115746827371,
+        13.32470636887792,
+        11.998685772210939,
+        11.057918921397716,
+        10.56312795037214,
+        9.234483397994245,
+        6.451559244861853,
+        5.871953274511114,
+        5.427246799733179,
+        3.658743587303813
+      ],
+      "rank_by_channel": {
+        "ch1": 8,
+        "ch2": 2,
+        "ch3": 1,
+        "ch4": 6,
+        "ch5": 9,
+        "ch6": 4,
+        "ch7": 10,
+        "ch8": 5,
+        "ch9": 3,
+        "ch10": 7
+      }
+    },
+    "S3": {
+      "channels_high_to_low": [
+        3,
+        7,
+        2,
+        4,
+        8,
+        5,
+        1,
+        6,
+        9,
+        10
+      ],
+      "relative_activation_percent_high_to_low": [
+        19.303430385284187,
+        16.54769971326985,
+        13.731149199718292,
+        13.394471230541551,
+        12.474675403503774,
+        7.682613055100802,
+        7.671998992020146,
+        4.381917468209809,
+        2.44947110032353,
+        2.362573452028063
+      ],
+      "rank_by_channel": {
+        "ch1": 7,
+        "ch2": 3,
+        "ch3": 1,
+        "ch4": 4,
+        "ch5": 6,
+        "ch6": 8,
+        "ch7": 2,
+        "ch8": 5,
+        "ch9": 9,
+        "ch10": 10
+      }
+    }
+  },
+  "source_profiles": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/code/emg_relative_channel_activation_by_gesture_s1_s10.json",
+  "figure": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_g1_relative_channel_activation_s1_s3_original_order.png"
+}

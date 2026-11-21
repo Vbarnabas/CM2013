@@ -1,0 +1,85 @@
+{
+  "dataset": "S1, gesture 1, all 10 channels, repetitions 1-10",
+  "reference_repetition": 4,
+  "method": "Find one lag per repetition maximizing equal-weight mean normalized cross-correlation across all channels; apply that same time offset to every channel.",
+  "lag_search": {
+    "maximum_absolute_lag_seconds": 0.8,
+    "minimum_overlap_seconds": 1.0
+  },
+  "smoothing": "Savitzky-Golay 7 samples (70 ms), order 2, for alignment/display; raw traces also shown faintly.",
+  "amplitude_normalization": "none",
+  "per_repetition": {
+    "1": {
+      "correlation_lag_samples": -33,
+      "applied_shared_x_offset_seconds": 0.33,
+      "mean_channel_correlation_before": 0.26958202279729593,
+      "mean_channel_correlation_after": 0.43317303133562735,
+      "duration_seconds": 3.05
+    },
+    "2": {
+      "correlation_lag_samples": -27,
+      "applied_shared_x_offset_seconds": 0.27,
+      "mean_channel_correlation_before": 0.30677162074680425,
+      "mean_channel_correlation_after": 0.38645524322898767,
+      "duration_seconds": 3.54
+    },
+    "3": {
+      "correlation_lag_samples": -12,
+      "applied_shared_x_offset_seconds": 0.12,
+      "mean_channel_correlation_before": 0.638702840176174,
+      "mean_channel_correlation_after": 0.6620564403678291,
+      "duration_seconds": 3.46
+    },
+    "4": {
+      "correlation_lag_samples": 0,
+      "applied_shared_x_offset_seconds": 0.0,
+      "mean_channel_correlation_before": 1.0,
+      "mean_channel_correlation_after": 1.0,
+      "duration_seconds": 3.71
+    },
+    "5": {
+      "correlation_lag_samples": 59,
+      "applied_shared_x_offset_seconds": -0.59,
+      "mean_channel_correlation_before": 0.10499586038437314,
+      "mean_channel_correlation_after": 0.45938234752093765,
+      "duration_seconds": 4.38
+    },
+    "6": {
+      "correlation_lag_samples": 39,
+      "applied_shared_x_offset_seconds": -0.39,
+      "mean_channel_correlation_before": 0.44906846651357313,
+      "mean_channel_correlation_after": 0.6768370892351482,
+      "duration_seconds": 3.72
+    },
+    "7": {
+      "correlation_lag_samples": 55,
+      "applied_shared_x_offset_seconds": -0.55,
+      "mean_channel_correlation_before": 0.4574448362207173,
+      "mean_channel_correlation_after": 0.7683202326596631,
+      "duration_seconds": 4.3
+    },
+    "8": {
+      "correlation_lag_samples": 59,
+      "applied_shared_x_offset_seconds": -0.59,
+      "mean_channel_correlation_before": 0.3915971000588062,
+      "mean_channel_correlation_after": 0.49725889979015525,
+      "duration_seconds": 4.12
+    },
+    "9": {
+      "correlation_lag_samples": 71,
+      "applied_shared_x_offset_seconds": -0.71,
+      "mean_channel_correlation_before": 0.1435794270998131,
+      "mean_channel_correlation_after": 0.49803915091245543,
+      "duration_seconds": 4.35
+    },
+    "10": {
+      "correlation_lag_samples": -24,
+      "applied_shared_x_offset_seconds": 0.24,
+      "mean_channel_correlation_before": 0.5073905821125297,
+      "mean_channel_correlation_after": 0.5522895782194126,
+      "duration_seconds": 3.52
+    }
+  },
+  "figure": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_s1_g1_all_channels_shared_rep_shifts.png",
+  "note": "The reference is Rep 4, matching the preceding Channel 1 alignment. This is exploratory visual alignment, not a model-preprocessing result."
+}

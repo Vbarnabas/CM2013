@@ -1,0 +1,536 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S10 only",
+  "protocol": "Strict zero-shot leave-one-subject-out. For each of ten folds, train on the other nine subjects and score the held-out subject. Held-out subject contributes no training examples, calibration, normalization/scaling statistics, feature selection, or tuning. Repetitions 1-2 excluded for all subjects; repetitions 3-10 scored.",
+  "windowing": "Supplied track defaults: 200 ms windows, 150 ms step; 10-channel rectified low-pass EMG envelope.",
+  "normalisation": "None; no RMS calibration for any subject.",
+  "features": "Both variants have 50 features. Relative MAV replaces each channel MAV with its MAV divided by the total MAV across all ten channels in that window; other 40 features are unchanged.",
+  "classifier": "Supplied balanced 200-tree random forest; seed 0.",
+  "n_windows_per_subject": {
+    "S1": 1883,
+    "S2": 2085,
+    "S3": 1909,
+    "S4": 2282,
+    "S5": 2791,
+    "S6": 2442,
+    "S7": 2180,
+    "S8": 1803,
+    "S9": 2226,
+    "S10": 2201
+  },
+  "summary": {
+    "absolute_mav": {
+      "mean_subject_macro_f1": 0.1537246660478042,
+      "sd_subject_macro_f1": 0.06473277248871165,
+      "min_subject_macro_f1": 0.05064798751938706,
+      "max_subject_macro_f1": 0.26856207643410035,
+      "subjects_improved_vs_absolute": null,
+      "pooled_macro_f1": 0.18164175159519966,
+      "per_subject": {
+        "S1": {
+          "n_test_windows": 1883,
+          "macro_f1": 0.1845054463330639,
+          "accuracy": 0.21667551779075941,
+          "balanced_accuracy": 0.23093053435357713,
+          "cohens_kappa": 0.14727529060967393
+        },
+        "S10": {
+          "n_test_windows": 2201,
+          "macro_f1": 0.14414129952275764,
+          "accuracy": 0.16992276238073603,
+          "balanced_accuracy": 0.15505720386260224,
+          "cohens_kappa": 0.08983115182031409
+        },
+        "S2": {
+          "n_test_windows": 2085,
+          "macro_f1": 0.0680117592459948,
+          "accuracy": 0.13956834532374102,
+          "balanced_accuracy": 0.13381138724051317,
+          "cohens_kappa": 0.061093000612217674
+        },
+        "S3": {
+          "n_test_windows": 1909,
+          "macro_f1": 0.1909996098249932,
+          "accuracy": 0.214772132006286,
+          "balanced_accuracy": 0.23463110708602533,
+          "cohens_kappa": 0.1495893552121993
+        },
+        "S4": {
+          "n_test_windows": 2282,
+          "macro_f1": 0.2287934175358132,
+          "accuracy": 0.25766871165644173,
+          "balanced_accuracy": 0.26337728918997144,
+          "cohens_kappa": 0.19010996355219534
+        },
+        "S5": {
+          "n_test_windows": 2791,
+          "macro_f1": 0.15747931026410242,
+          "accuracy": 0.20888570404872805,
+          "balanced_accuracy": 0.19436577362481913,
+          "cohens_kappa": 0.13108029528894682
+        },
+        "S6": {
+          "n_test_windows": 2442,
+          "macro_f1": 0.1402166516469928,
+          "accuracy": 0.16625716625716624,
+          "balanced_accuracy": 0.17067999902516895,
+          "cohens_kappa": 0.0928821552421375
+        },
+        "S7": {
+          "n_test_windows": 2180,
+          "macro_f1": 0.05064798751938706,
+          "accuracy": 0.08944954128440367,
+          "balanced_accuracy": 0.07623738804948985,
+          "cohens_kappa": -0.002607246862696311
+        },
+        "S8": {
+          "n_test_windows": 1803,
+          "macro_f1": 0.26856207643410035,
+          "accuracy": 0.29728230726566834,
+          "balanced_accuracy": 0.29655511647511246,
+          "cohens_kappa": 0.23271647939144002
+        },
+        "S9": {
+          "n_test_windows": 2226,
+          "macro_f1": 0.10388910215083652,
+          "accuracy": 0.12668463611859837,
+          "balanced_accuracy": 0.12057365131575161,
+          "cohens_kappa": 0.04360352682670032
+        }
+      },
+      "pooled_confusion_matrix": [
+        [
+          496,
+          312,
+          115,
+          206,
+          82,
+          30,
+          84,
+          34,
+          87,
+          180,
+          145,
+          117
+        ],
+        [
+          188,
+          430,
+          131,
+          132,
+          14,
+          24,
+          75,
+          47,
+          95,
+          253,
+          227,
+          125
+        ],
+        [
+          81,
+          164,
+          496,
+          155,
+          40,
+          73,
+          244,
+          190,
+          93,
+          138,
+          275,
+          104
+        ],
+        [
+          73,
+          122,
+          136,
+          496,
+          53,
+          74,
+          136,
+          180,
+          60,
+          168,
+          93,
+          106
+        ],
+        [
+          170,
+          88,
+          267,
+          124,
+          160,
+          27,
+          180,
+          195,
+          185,
+          114,
+          102,
+          195
+        ],
+        [
+          24,
+          105,
+          182,
+          266,
+          53,
+          173,
+          251,
+          365,
+          118,
+          61,
+          93,
+          112
+        ],
+        [
+          48,
+          206,
+          265,
+          96,
+          183,
+          64,
+          232,
+          95,
+          203,
+          79,
+          191,
+          181
+        ],
+        [
+          51,
+          135,
+          229,
+          76,
+          196,
+          206,
+          114,
+          374,
+          74,
+          131,
+          189,
+          151
+        ],
+        [
+          58,
+          165,
+          174,
+          25,
+          61,
+          65,
+          98,
+          63,
+          147,
+          283,
+          198,
+          304
+        ],
+        [
+          210,
+          214,
+          131,
+          92,
+          31,
+          41,
+          45,
+          161,
+          108,
+          170,
+          462,
+          184
+        ],
+        [
+          79,
+          157,
+          188,
+          26,
+          41,
+          34,
+          28,
+          104,
+          43,
+          303,
+          632,
+          75
+        ],
+        [
+          90,
+          158,
+          130,
+          17,
+          131,
+          15,
+          65,
+          174,
+          196,
+          236,
+          365,
+          267
+        ]
+      ]
+    },
+    "relative_mav": {
+      "mean_subject_macro_f1": 0.1619885629668154,
+      "sd_subject_macro_f1": 0.048394164236599736,
+      "min_subject_macro_f1": 0.0911250202927001,
+      "max_subject_macro_f1": 0.2659264419236787,
+      "subjects_improved_vs_absolute": 6,
+      "pooled_macro_f1": 0.18895653332020587,
+      "per_subject": {
+        "S1": {
+          "n_test_windows": 1883,
+          "macro_f1": 0.19044067977298684,
+          "accuracy": 0.2214551248008497,
+          "balanced_accuracy": 0.2347389493853147,
+          "cohens_kappa": 0.1520951602231938
+        },
+        "S10": {
+          "n_test_windows": 2201,
+          "macro_f1": 0.13804203275715163,
+          "accuracy": 0.16855974557019537,
+          "balanced_accuracy": 0.1539468928979982,
+          "cohens_kappa": 0.08882004228071527
+        },
+        "S2": {
+          "n_test_windows": 2085,
+          "macro_f1": 0.0911250202927001,
+          "accuracy": 0.14292565947242206,
+          "balanced_accuracy": 0.14051404696764305,
+          "cohens_kappa": 0.06587005149141589
+        },
+        "S3": {
+          "n_test_windows": 1909,
+          "macro_f1": 0.16942718364208434,
+          "accuracy": 0.19800942902042953,
+          "balanced_accuracy": 0.21791667611530754,
+          "cohens_kappa": 0.1313685583295241
+        },
+        "S4": {
+          "n_test_windows": 2282,
+          "macro_f1": 0.20118338343442907,
+          "accuracy": 0.22480280455740578,
+          "balanced_accuracy": 0.22939121756113748,
+          "cohens_kappa": 0.15399702788303415
+        },
+        "S5": {
+          "n_test_windows": 2791,
+          "macro_f1": 0.17793264082142102,
+          "accuracy": 0.2178430670010749,
+          "balanced_accuracy": 0.2054931360995805,
+          "cohens_kappa": 0.1412342794609951
+        },
+        "S6": {
+          "n_test_windows": 2442,
+          "macro_f1": 0.14893693634125174,
+          "accuracy": 0.18386568386568386,
+          "balanced_accuracy": 0.18956838848551982,
+          "cohens_kappa": 0.11098669596125899
+        },
+        "S7": {
+          "n_test_windows": 2180,
+          "macro_f1": 0.10425061799820835,
+          "accuracy": 0.13119266055045872,
+          "balanced_accuracy": 0.1157817136567685,
+          "cohens_kappa": 0.041197270343255155
+        },
+        "S8": {
+          "n_test_windows": 1803,
+          "macro_f1": 0.2659264419236787,
+          "accuracy": 0.310038824181919,
+          "balanced_accuracy": 0.30641653905868954,
+          "cohens_kappa": 0.24607074309493482
+        },
+        "S9": {
+          "n_test_windows": 2226,
+          "macro_f1": 0.13262069268424206,
+          "accuracy": 0.14914645103324348,
+          "balanced_accuracy": 0.14316781519106048,
+          "cohens_kappa": 0.06722317050101945
+        }
+      },
+      "pooled_confusion_matrix": [
+        [
+          449,
+          290,
+          110,
+          213,
+          95,
+          23,
+          95,
+          41,
+          15,
+          212,
+          146,
+          199
+        ],
+        [
+          273,
+          351,
+          127,
+          117,
+          15,
+          22,
+          78,
+          70,
+          43,
+          249,
+          256,
+          140
+        ],
+        [
+          77,
+          177,
+          513,
+          155,
+          70,
+          60,
+          282,
+          170,
+          86,
+          160,
+          232,
+          71
+        ],
+        [
+          66,
+          177,
+          125,
+          542,
+          30,
+          38,
+          157,
+          181,
+          48,
+          125,
+          102,
+          106
+        ],
+        [
+          186,
+          135,
+          278,
+          98,
+          167,
+          38,
+          175,
+          220,
+          99,
+          108,
+          122,
+          181
+        ],
+        [
+          28,
+          123,
+          144,
+          267,
+          37,
+          283,
+          150,
+          395,
+          56,
+          82,
+          95,
+          143
+        ],
+        [
+          43,
+          202,
+          320,
+          95,
+          176,
+          86,
+          227,
+          114,
+          131,
+          88,
+          163,
+          198
+        ],
+        [
+          59,
+          195,
+          186,
+          77,
+          200,
+          177,
+          112,
+          437,
+          54,
+          134,
+          142,
+          153
+        ],
+        [
+          47,
+          146,
+          156,
+          26,
+          81,
+          63,
+          91,
+          83,
+          121,
+          239,
+          205,
+          383
+        ],
+        [
+          231,
+          200,
+          99,
+          92,
+          39,
+          52,
+          58,
+          204,
+          101,
+          176,
+          428,
+          169
+        ],
+        [
+          76,
+          225,
+          107,
+          29,
+          45,
+          35,
+          28,
+          122,
+          38,
+          266,
+          624,
+          115
+        ],
+        [
+          96,
+          134,
+          151,
+          18,
+          183,
+          17,
+          70,
+          169,
+          206,
+          228,
+          251,
+          321
+        ]
+      ]
+    }
+  },
+  "per_subject_relative_minus_absolute_macro_f1": {
+    "S1": 0.005935233439922943,
+    "S2": 0.023113261046705302,
+    "S3": -0.02157242618290886,
+    "S4": -0.02761003410138413,
+    "S5": 0.0204533305573186,
+    "S6": 0.00872028469425895,
+    "S7": 0.05360263047882129,
+    "S8": -0.002635634510421647,
+    "S9": 0.028731590533405543,
+    "S10": -0.006099266765606015
+  },
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_relative_mav_zero_shot_loso_s1_s10.png",
+  "caution": "Ten development subjects; exploratory comparison, not final independent evaluation. S23-S27 were not loaded or used."
+}

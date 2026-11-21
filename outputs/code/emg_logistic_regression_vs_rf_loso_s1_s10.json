@@ -1,0 +1,241 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S10",
+  "features": "same 50 features: calibrated per-channel RMS and relative MAV; repetitions 1-2 calibration, 3-10 scored",
+  "validation": "LeaveOneGroupOut by subject; same folds for both classifiers; no subject overlap",
+  "class_weights": "balanced for both models, matching supplied baseline setting",
+  "logistic_regression": "StandardScaler fit inside each training fold, then multinomial LogisticRegression (lbfgs, max_iter=3000, class_weight=balanced)",
+  "results": {
+    "random_forest": {
+      "pooled_macro_f1": 0.20090823462654497,
+      "mean_subject_macro_f1": 0.19246625780389065,
+      "sd_subject_macro_f1": 0.06325908548278315,
+      "subject_macro_f1_range": [
+        0.08453560780760354,
+        0.31279356139059905
+      ],
+      "mean_subject_kappa": 0.13680459212526586,
+      "per_subject": {
+        "S1": {
+          "macro_f1": 0.31279356139059905,
+          "cohens_kappa": 0.26078830285762256
+        },
+        "S2": {
+          "macro_f1": 0.08453560780760354,
+          "cohens_kappa": 0.003979646806345771
+        },
+        "S3": {
+          "macro_f1": 0.18974117157124157,
+          "cohens_kappa": 0.1210049899700888
+        },
+        "S4": {
+          "macro_f1": 0.20491506984569863,
+          "cohens_kappa": 0.1391945613928467
+        },
+        "S5": {
+          "macro_f1": 0.19275542507994825,
+          "cohens_kappa": 0.1363850334227673
+        },
+        "S6": {
+          "macro_f1": 0.15697813330425378,
+          "cohens_kappa": 0.10733827232229332
+        },
+        "S7": {
+          "macro_f1": 0.10618973743514198,
+          "cohens_kappa": 0.05529846934827365
+        },
+        "S8": {
+          "macro_f1": 0.2421103118145804,
+          "cohens_kappa": 0.20609181759007544
+        },
+        "S9": {
+          "macro_f1": 0.24304900406775062,
+          "cohens_kappa": 0.18938272103556886
+        },
+        "S10": {
+          "macro_f1": 0.1915945557220885,
+          "cohens_kappa": 0.14858210650677606
+        }
+      },
+      "folds": [
+        {
+          "held_out_subject": "S1",
+          "n_test_windows": 1883,
+          "macro_f1": 0.31279356139059905,
+          "cohens_kappa": 0.26078830285762256
+        },
+        {
+          "held_out_subject": "S10",
+          "n_test_windows": 2201,
+          "macro_f1": 0.1915945557220885,
+          "cohens_kappa": 0.14858210650677606
+        },
+        {
+          "held_out_subject": "S2",
+          "n_test_windows": 2085,
+          "macro_f1": 0.08453560780760354,
+          "cohens_kappa": 0.003979646806345771
+        },
+        {
+          "held_out_subject": "S3",
+          "n_test_windows": 1909,
+          "macro_f1": 0.18974117157124157,
+          "cohens_kappa": 0.1210049899700888
+        },
+        {
+          "held_out_subject": "S4",
+          "n_test_windows": 2282,
+          "macro_f1": 0.20491506984569863,
+          "cohens_kappa": 0.1391945613928467
+        },
+        {
+          "held_out_subject": "S5",
+          "n_test_windows": 2791,
+          "macro_f1": 0.19275542507994825,
+          "cohens_kappa": 0.1363850334227673
+        },
+        {
+          "held_out_subject": "S6",
+          "n_test_windows": 2442,
+          "macro_f1": 0.15697813330425378,
+          "cohens_kappa": 0.10733827232229332
+        },
+        {
+          "held_out_subject": "S7",
+          "n_test_windows": 2180,
+          "macro_f1": 0.10618973743514198,
+          "cohens_kappa": 0.05529846934827365
+        },
+        {
+          "held_out_subject": "S8",
+          "n_test_windows": 1803,
+          "macro_f1": 0.2421103118145804,
+          "cohens_kappa": 0.20609181759007544
+        },
+        {
+          "held_out_subject": "S9",
+          "n_test_windows": 2226,
+          "macro_f1": 0.24304900406775062,
+          "cohens_kappa": 0.18938272103556886
+        }
+      ],
+      "convergence_warnings": []
+    },
+    "logistic_regression": {
+      "pooled_macro_f1": 0.20382469061639327,
+      "mean_subject_macro_f1": 0.18849178587892546,
+      "sd_subject_macro_f1": 0.07156748621925274,
+      "subject_macro_f1_range": [
+        0.04582057459658196,
+        0.28274499724876556
+      ],
+      "mean_subject_kappa": 0.12987261956778437,
+      "per_subject": {
+        "S1": {
+          "macro_f1": 0.28274499724876556,
+          "cohens_kappa": 0.24073659810792458
+        },
+        "S2": {
+          "macro_f1": 0.04582057459658196,
+          "cohens_kappa": -0.037109894930493104
+        },
+        "S3": {
+          "macro_f1": 0.23631654747852285,
+          "cohens_kappa": 0.1607114308553158
+        },
+        "S4": {
+          "macro_f1": 0.19423014582336542,
+          "cohens_kappa": 0.14400483285740173
+        },
+        "S5": {
+          "macro_f1": 0.23416890859245418,
+          "cohens_kappa": 0.19392071521459553
+        },
+        "S6": {
+          "macro_f1": 0.22028954164945558,
+          "cohens_kappa": 0.18893045550523802
+        },
+        "S7": {
+          "macro_f1": 0.0909252193222198,
+          "cohens_kappa": 0.011546927810035412
+        },
+        "S8": {
+          "macro_f1": 0.2599727750358541,
+          "cohens_kappa": 0.22087913894453526
+        },
+        "S9": {
+          "macro_f1": 0.14726622103053047,
+          "cohens_kappa": 0.07329013647003557
+        },
+        "S10": {
+          "macro_f1": 0.17318292801150462,
+          "cohens_kappa": 0.10181585484325506
+        }
+      },
+      "folds": [
+        {
+          "held_out_subject": "S1",
+          "n_test_windows": 1883,
+          "macro_f1": 0.28274499724876556,
+          "cohens_kappa": 0.24073659810792458
+        },
+        {
+          "held_out_subject": "S10",
+          "n_test_windows": 2201,
+          "macro_f1": 0.17318292801150462,
+          "cohens_kappa": 0.10181585484325506
+        },
+        {
+          "held_out_subject": "S2",
+          "n_test_windows": 2085,
+          "macro_f1": 0.04582057459658196,
+          "cohens_kappa": -0.037109894930493104
+        },
+        {
+          "held_out_subject": "S3",
+          "n_test_windows": 1909,
+          "macro_f1": 0.23631654747852285,
+          "cohens_kappa": 0.1607114308553158
+        },
+        {
+          "held_out_subject": "S4",
+          "n_test_windows": 2282,
+          "macro_f1": 0.19423014582336542,
+          "cohens_kappa": 0.14400483285740173
+        },
+        {
+          "held_out_subject": "S5",
+          "n_test_windows": 2791,
+          "macro_f1": 0.23416890859245418,
+          "cohens_kappa": 0.19392071521459553
+        },
+        {
+          "held_out_subject": "S6",
+          "n_test_windows": 2442,
+          "macro_f1": 0.22028954164945558,
+          "cohens_kappa": 0.18893045550523802
+        },
+        {
+          "held_out_subject": "S7",
+          "n_test_windows": 2180,
+          "macro_f1": 0.0909252193222198,
+          "cohens_kappa": 0.011546927810035412
+        },
+        {
+          "held_out_subject": "S8",
+          "n_test_windows": 1803,
+          "macro_f1": 0.2599727750358541,
+          "cohens_kappa": 0.22087913894453526
+        },
+        {
+          "held_out_subject": "S9",
+          "n_test_windows": 2226,
+          "macro_f1": 0.14726622103053047,
+          "cohens_kappa": 0.07329013647003557
+        }
+      ],
+      "convergence_warnings": []
+    }
+  },
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_logistic_regression_vs_rf_loso_s1_s10.png",
+  "caution": "Five subjects only; exploratory comparison, not a definitive model choice."
+}

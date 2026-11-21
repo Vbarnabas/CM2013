@@ -1,0 +1,290 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S10 only",
+  "protocol": "Calibrated new-subject LOSO. Each fold trains on nine subjects and evaluates the tenth. Every subject uses repetitions 1-2 for its own label-free per-channel RMS calibration; repetitions 3-10 are training/scoring windows. The held-out subject's repetitions 3-10 are never used to fit the model, scaler, feature selection, or tune parameters. This is a calibration setting, not zero-shot.",
+  "windowing": "200 ms windows, 150 ms step, 100 Hz envelope.",
+  "baseline_features": "50 features: per-channel RMS, waveform length, variance, mean frequency, and relative MAV shares after per-channel RMS calibration.",
+  "peak_rise_feature": "Per channel/window: maximum normalized envelope minus first normalized sample. Ten added features; positive value indicates a rise from the window start to its peak.",
+  "peak_width_feature": "Per channel/window: duration of the contiguous region around the maximum above halfway between that window's minimum and maximum. Ten added features; 200 ms-window boundaries censor widths when the region touches an edge. Edge-touch rate recorded by subject.",
+  "classifier": "Supplied balanced 200-tree random forest, seed 0. Identical LOSO folds and labels across variants; no hyperparameter tuning.",
+  "summary": {
+    "calibrated_baseline_50": {
+      "mean_subject_macro_f1": 0.19246625780389065,
+      "sd_subject_macro_f1": 0.06325908548278315,
+      "min_subject_macro_f1": 0.08453560780760354,
+      "max_subject_macro_f1": 0.31279356139059905,
+      "pooled_macro_f1": 0.20090823462654497,
+      "per_subject": {
+        "S1": {
+          "n_test_windows": 1883,
+          "macro_f1": 0.31279356139059905,
+          "accuracy": 0.3244822092405735,
+          "balanced_accuracy": 0.3331720683415802,
+          "cohens_kappa": 0.26078830285762256
+        },
+        "S10": {
+          "n_test_windows": 2201,
+          "macro_f1": 0.1915945557220885,
+          "accuracy": 0.2194457064970468,
+          "balanced_accuracy": 0.2177386771103771,
+          "cohens_kappa": 0.14858210650677606
+        },
+        "S2": {
+          "n_test_windows": 2085,
+          "macro_f1": 0.08453560780760354,
+          "accuracy": 0.08345323741007195,
+          "balanced_accuracy": 0.08196056170620054,
+          "cohens_kappa": 0.003979646806345771
+        },
+        "S3": {
+          "n_test_windows": 1909,
+          "macro_f1": 0.18974117157124157,
+          "accuracy": 0.1891042430591933,
+          "balanced_accuracy": 0.19810497939572316,
+          "cohens_kappa": 0.1210049899700888
+        },
+        "S4": {
+          "n_test_windows": 2282,
+          "macro_f1": 0.20491506984569863,
+          "accuracy": 0.2112182296231376,
+          "balanced_accuracy": 0.21377353522037668,
+          "cohens_kappa": 0.1391945613928467
+        },
+        "S5": {
+          "n_test_windows": 2791,
+          "macro_f1": 0.19275542507994825,
+          "accuracy": 0.2096022930849158,
+          "balanced_accuracy": 0.20864214239200227,
+          "cohens_kappa": 0.1363850334227673
+        },
+        "S6": {
+          "n_test_windows": 2442,
+          "macro_f1": 0.15697813330425378,
+          "accuracy": 0.18386568386568386,
+          "balanced_accuracy": 0.16820289742482994,
+          "cohens_kappa": 0.10733827232229332
+        },
+        "S7": {
+          "n_test_windows": 2180,
+          "macro_f1": 0.10618973743514198,
+          "accuracy": 0.13944954128440368,
+          "balanced_accuracy": 0.12536448885672466,
+          "cohens_kappa": 0.05529846934827365
+        },
+        "S8": {
+          "n_test_windows": 1803,
+          "macro_f1": 0.2421103118145804,
+          "accuracy": 0.27287853577371046,
+          "balanced_accuracy": 0.2708960435539218,
+          "cohens_kappa": 0.20609181759007544
+        },
+        "S9": {
+          "n_test_windows": 2226,
+          "macro_f1": 0.24304900406775062,
+          "accuracy": 0.2628032345013477,
+          "balanced_accuracy": 0.25466999666560025,
+          "cohens_kappa": 0.18938272103556886
+        }
+      }
+    },
+    "plus_peak_rise_60": {
+      "mean_subject_macro_f1": 0.19011630513832767,
+      "sd_subject_macro_f1": 0.06163287340511313,
+      "min_subject_macro_f1": 0.08587543100432399,
+      "max_subject_macro_f1": 0.31413005842915803,
+      "pooled_macro_f1": 0.19916851553831816,
+      "per_subject": {
+        "S1": {
+          "n_test_windows": 1883,
+          "macro_f1": 0.31413005842915803,
+          "accuracy": 0.3340414232607541,
+          "balanced_accuracy": 0.3428502504551556,
+          "cohens_kappa": 0.2711811412477334
+        },
+        "S10": {
+          "n_test_windows": 2201,
+          "macro_f1": 0.18737648283776587,
+          "accuracy": 0.21717401181281235,
+          "balanced_accuracy": 0.21574954578899108,
+          "cohens_kappa": 0.14642801998520782
+        },
+        "S2": {
+          "n_test_windows": 2085,
+          "macro_f1": 0.08587543100432399,
+          "accuracy": 0.08585131894484413,
+          "balanced_accuracy": 0.08458475216654321,
+          "cohens_kappa": 0.00649973537559545
+        },
+        "S3": {
+          "n_test_windows": 1909,
+          "macro_f1": 0.18244344032919413,
+          "accuracy": 0.17967522262964902,
+          "balanced_accuracy": 0.18871918278960012,
+          "cohens_kappa": 0.11130116828681014
+        },
+        "S4": {
+          "n_test_windows": 2282,
+          "macro_f1": 0.20642591109654904,
+          "accuracy": 0.2112182296231376,
+          "balanced_accuracy": 0.21447584619125426,
+          "cohens_kappa": 0.13939799762745708
+        },
+        "S5": {
+          "n_test_windows": 2791,
+          "macro_f1": 0.20448804725005643,
+          "accuracy": 0.22106771766391975,
+          "balanced_accuracy": 0.22174459308486152,
+          "cohens_kappa": 0.148828369011612
+        },
+        "S6": {
+          "n_test_windows": 2442,
+          "macro_f1": 0.15972471625272758,
+          "accuracy": 0.18181818181818182,
+          "balanced_accuracy": 0.16849248546010984,
+          "cohens_kappa": 0.10468167501836834
+        },
+        "S7": {
+          "n_test_windows": 2180,
+          "macro_f1": 0.10470038085944074,
+          "accuracy": 0.1389908256880734,
+          "balanced_accuracy": 0.12575805460496778,
+          "cohens_kappa": 0.055204978122582626
+        },
+        "S8": {
+          "n_test_windows": 1803,
+          "macro_f1": 0.23547726486446083,
+          "accuracy": 0.26622296173044924,
+          "balanced_accuracy": 0.265423977640326,
+          "cohens_kappa": 0.19874822517435864
+        },
+        "S9": {
+          "n_test_windows": 2226,
+          "macro_f1": 0.2205213184595999,
+          "accuracy": 0.24393530997304583,
+          "balanced_accuracy": 0.2351866989415906,
+          "cohens_kappa": 0.16856554865768125
+        }
+      },
+      "subjects_improved_vs_baseline": 5
+    },
+    "plus_peak_width_60": {
+      "mean_subject_macro_f1": 0.19785475259062615,
+      "sd_subject_macro_f1": 0.06147353929316075,
+      "min_subject_macro_f1": 0.08362649973042464,
+      "max_subject_macro_f1": 0.3065403329461904,
+      "pooled_macro_f1": 0.20740294433422338,
+      "per_subject": {
+        "S1": {
+          "n_test_windows": 1883,
+          "macro_f1": 0.3065403329461904,
+          "accuracy": 0.3228890069038768,
+          "balanced_accuracy": 0.33309864169895015,
+          "cohens_kappa": 0.2586259339261259
+        },
+        "S10": {
+          "n_test_windows": 2201,
+          "macro_f1": 0.207585232485704,
+          "accuracy": 0.2385279418446161,
+          "balanced_accuracy": 0.23596813703649597,
+          "cohens_kappa": 0.1697960339267538
+        },
+        "S2": {
+          "n_test_windows": 2085,
+          "macro_f1": 0.08362649973042464,
+          "accuracy": 0.08489208633093526,
+          "balanced_accuracy": 0.08339191329961117,
+          "cohens_kappa": 0.005170727535393271
+        },
+        "S3": {
+          "n_test_windows": 1909,
+          "macro_f1": 0.201433419820407,
+          "accuracy": 0.1995809324253536,
+          "balanced_accuracy": 0.20962196645413297,
+          "cohens_kappa": 0.13261564546857807
+        },
+        "S4": {
+          "n_test_windows": 2282,
+          "macro_f1": 0.22108974457107033,
+          "accuracy": 0.2283085013146363,
+          "balanced_accuracy": 0.2315444606117468,
+          "cohens_kappa": 0.15815267121841348
+        },
+        "S5": {
+          "n_test_windows": 2791,
+          "macro_f1": 0.20172924878206608,
+          "accuracy": 0.21676818344679327,
+          "balanced_accuracy": 0.21577325217039978,
+          "cohens_kappa": 0.1442716192133633
+        },
+        "S6": {
+          "n_test_windows": 2442,
+          "macro_f1": 0.16885272777366908,
+          "accuracy": 0.19983619983619982,
+          "balanced_accuracy": 0.18261119249882307,
+          "cohens_kappa": 0.12469104323468594
+        },
+        "S7": {
+          "n_test_windows": 2180,
+          "macro_f1": 0.10892040317083906,
+          "accuracy": 0.14311926605504588,
+          "balanced_accuracy": 0.12740968690566012,
+          "cohens_kappa": 0.060607542563135386
+        },
+        "S8": {
+          "n_test_windows": 1803,
+          "macro_f1": 0.24517260064288146,
+          "accuracy": 0.27842484747642815,
+          "balanced_accuracy": 0.27688932676608974,
+          "cohens_kappa": 0.21216105789334216
+        },
+        "S9": {
+          "n_test_windows": 2226,
+          "macro_f1": 0.23359731598300948,
+          "accuracy": 0.25651392632524705,
+          "balanced_accuracy": 0.2454625208231995,
+          "cohens_kappa": 0.18162491891843868
+        }
+      },
+      "subjects_improved_vs_baseline": 7
+    }
+  },
+  "per_subject_macro_f1_delta_vs_baseline": {
+    "plus_peak_rise_60": {
+      "S1": 0.0013364970385589814,
+      "S2": 0.0013398231967204494,
+      "S3": -0.007297731242047439,
+      "S4": 0.0015108412508504088,
+      "S5": 0.011732622170108176,
+      "S6": 0.002746582948473797,
+      "S7": -0.0014893565757012478,
+      "S8": -0.00663304695011957,
+      "S9": -0.022527685608150716,
+      "S10": -0.004218072884322632
+    },
+    "plus_peak_width_60": {
+      "S1": -0.006253228444408676,
+      "S2": -0.000909108077178894,
+      "S3": 0.011692248249165427,
+      "S4": 0.016174674725371707,
+      "S5": 0.008973823702117828,
+      "S6": 0.0118745944694153,
+      "S7": 0.00273066573569708,
+      "S8": 0.003062288828301063,
+      "S9": -0.009451688084741144,
+      "S10": 0.015990676763615513
+    }
+  },
+  "peak_width_edge_touch_fraction_per_subject": {
+    "S1": 0.6314391927774827,
+    "S2": 0.6391846522781774,
+    "S3": 0.6175484546883185,
+    "S4": 0.5790096406660824,
+    "S5": 0.646900752418488,
+    "S6": 0.6703112203112203,
+    "S7": 0.6120642201834863,
+    "S8": 0.6529118136439268,
+    "S9": 0.5960017969451932,
+    "S10": 0.6393911858246252
+  },
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_peak_rise_width_calibrated_loso_s1_s10.png",
+  "caution": "Exploratory comparison on S1-S10, calibrated use only. S23-S27 were not loaded or used."
+}

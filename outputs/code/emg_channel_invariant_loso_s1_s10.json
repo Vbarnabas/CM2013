@@ -1,0 +1,72 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S10 only",
+  "protocol": "Strict zero-shot LOSO; each fold fits on nine subjects and predicts the tenth; no held-out subject data used for training, calibration, scaling, or feature selection.",
+  "repetitions": "3-10 only; repetitions 1-2 excluded for all subjects",
+  "classifier": "Same supplied balanced 200-tree random forest in all variants",
+  "features": {
+    "original_50_features": "Per-channel MAV, RMS, waveform length, variance, and mean frequency.",
+    "invariant_9_features_only": "Per-window relative MAV shares: sorted values for channels 1-8 plus one combined share for channels 9+10. Sorting removes the identity/order of channels 1-8.",
+    "original_plus_invariant_59_features": "Original 50 features concatenated with the 9 invariant activation features."
+  },
+  "summary": {
+    "original_50_features": {
+      "mean_subject_macro_f1": 0.1537246660478042,
+      "sd_subject_macro_f1": 0.06473277248871165,
+      "min_subject_macro_f1": 0.05064798751938706,
+      "max_subject_macro_f1": 0.26856207643410035,
+      "per_subject_macro_f1": {
+        "S1": 0.1845054463330639,
+        "S10": 0.14414129952275764,
+        "S2": 0.0680117592459948,
+        "S3": 0.1909996098249932,
+        "S4": 0.2287934175358132,
+        "S5": 0.15747931026410242,
+        "S6": 0.1402166516469928,
+        "S7": 0.05064798751938706,
+        "S8": 0.26856207643410035,
+        "S9": 0.10388910215083652
+      },
+      "pooled_macro_f1": 0.18164175159519966
+    },
+    "invariant_9_features_only": {
+      "mean_subject_macro_f1": 0.09628934212948775,
+      "sd_subject_macro_f1": 0.02031642311759945,
+      "min_subject_macro_f1": 0.06699737737971706,
+      "max_subject_macro_f1": 0.12243261273436108,
+      "per_subject_macro_f1": {
+        "S1": 0.09949484185032804,
+        "S10": 0.12243261273436108,
+        "S2": 0.06699737737971706,
+        "S3": 0.12080477815652517,
+        "S4": 0.08396408150787532,
+        "S5": 0.10197387928714959,
+        "S6": 0.07406692732877018,
+        "S7": 0.10250714768401903,
+        "S8": 0.1203880057852786,
+        "S9": 0.07026376958085348
+      },
+      "pooled_macro_f1": 0.10181703291278327
+    },
+    "original_plus_invariant_59_features": {
+      "mean_subject_macro_f1": 0.15239415233377895,
+      "sd_subject_macro_f1": 0.05388914303493083,
+      "min_subject_macro_f1": 0.07524601624569785,
+      "max_subject_macro_f1": 0.268892375234946,
+      "per_subject_macro_f1": {
+        "S1": 0.1832582196005966,
+        "S10": 0.13558096542467385,
+        "S2": 0.08046171046673276,
+        "S3": 0.1712804581945441,
+        "S4": 0.18401880718426092,
+        "S5": 0.16936073269686272,
+        "S6": 0.13942419557043287,
+        "S7": 0.07524601624569785,
+        "S8": 0.268892375234946,
+        "S9": 0.11641804271904167
+      },
+      "pooled_macro_f1": 0.17830353184551306
+    }
+  },
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_channel_invariant_loso_s1_s10.png",
+  "caution": "Exploratory comparison on ten subjects; no hyperparameter tuning."
+}

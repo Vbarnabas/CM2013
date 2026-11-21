@@ -1,0 +1,1426 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S10",
+  "source_data": "calibration repetitions 1-2 only; no score repetitions used",
+  "pattern": "For each gesture, RMS by channel divided by that channel's calibration RMS; ring channels 1-8 then expressed as within-gesture shares. Channels 9 and 10 retained as separate fixed channels.",
+  "ring_comparison": "Pearson correlation of flattened 12-gesture x 8-channel profiles; also maximize correlation over eight circular rotations of one profile.",
+  "n_subject_pairs": 45,
+  "pairwise_ring_raw_correlation_mean_sd": [
+    0.20820306778882305,
+    0.1399292156736692
+  ],
+  "pairwise_ring_best_circular_shift_correlation_mean_sd": [
+    0.33281844519828546,
+    0.10605575723743746
+  ],
+  "mean_pairwise_correlation_gain_from_best_shift": 0.12461537740946241,
+  "pairwise_best_shift_histogram": {
+    "0": 18,
+    "1": 17,
+    "2": 4,
+    "3": 0,
+    "4": 0,
+    "5": 1,
+    "6": 0,
+    "7": 5
+  },
+  "alignment_to_s1_by_subject": {
+    "S2": {
+      "best_shift_to_s1": 7,
+      "raw_correlation": 0.09639503187781111,
+      "best_correlation": 0.2520660788438719,
+      "all_shift_correlations": [
+        0.09639503187781111,
+        -0.03688291501877125,
+        0.020452157510958854,
+        -0.11582922354140149,
+        -0.12605918375189998,
+        -0.19953049090213007,
+        0.10938854498156088,
+        0.2520660788438719
+      ]
+    },
+    "S3": {
+      "best_shift_to_s1": 0,
+      "raw_correlation": 0.32858866473408155,
+      "best_correlation": 0.32858866473408155,
+      "all_shift_correlations": [
+        0.32858866473408155,
+        0.04137943097793687,
+        -0.11307680425310462,
+        -0.06828645508280644,
+        -0.05204034464140094,
+        -0.11695930625484485,
+        -0.10023145764729244,
+        0.08062627216743075
+      ]
+    },
+    "S4": {
+      "best_shift_to_s1": 0,
+      "raw_correlation": 0.2403265646442075,
+      "best_correlation": 0.2403265646442075,
+      "all_shift_correlations": [
+        0.2403265646442075,
+        0.14674021459799158,
+        0.05168433224548333,
+        -0.1648151610072829,
+        0.07100642500425637,
+        -0.05576497914779267,
+        -0.17803870961318496,
+        -0.1111386867236782
+      ]
+    },
+    "S5": {
+      "best_shift_to_s1": 0,
+      "raw_correlation": 0.12178245934679885,
+      "best_correlation": 0.12178245934679885,
+      "all_shift_correlations": [
+        0.12178245934679885,
+        0.10232169095781428,
+        -0.1073122194825046,
+        0.035866484080060726,
+        0.015018575522163015,
+        -0.2318185234634827,
+        0.0776738799888758,
+        -0.013532346949725391
+      ]
+    },
+    "S6": {
+      "best_shift_to_s1": 0,
+      "raw_correlation": 0.1461815159522598,
+      "best_correlation": 0.1461815159522598,
+      "all_shift_correlations": [
+        0.1461815159522598,
+        -0.09497387817799248,
+        -0.057037864791976325,
+        -0.15579189813226565,
+        0.07844665341624862,
+        0.04264478975010796,
+        -0.06103810373740631,
+        0.10156878572102443
+      ]
+    },
+    "S7": {
+      "best_shift_to_s1": 2,
+      "raw_correlation": 0.030816800489337732,
+      "best_correlation": 0.1627881998230938,
+      "all_shift_correlations": [
+        0.030816800489337732,
+        0.150734289500483,
+        0.1627881998230938,
+        0.008205838577565957,
+        -0.06296397748926075,
+        -0.18803262781475355,
+        -0.14769326650511658,
+        0.04614474341865045
+      ]
+    },
+    "S8": {
+      "best_shift_to_s1": 7,
+      "raw_correlation": 0.043221133980109384,
+      "best_correlation": 0.5027912029784462,
+      "all_shift_correlations": [
+        0.043221133980109384,
+        0.2253959132645504,
+        -0.11752381997054871,
+        -0.048879324714610504,
+        -0.10913113715317742,
+        -0.3114642172778832,
+        -0.18440975110688604,
+        0.5027912029784462
+      ]
+    },
+    "S9": {
+      "best_shift_to_s1": 7,
+      "raw_correlation": -0.002440697449669488,
+      "best_correlation": 0.26077510819727373,
+      "all_shift_correlations": [
+        -0.002440697449669488,
+        -0.053068171213926464,
+        0.042114823325841565,
+        -0.08283476882385439,
+        -0.13873902846538108,
+        0.0005213347632438753,
+        -0.02632860033352779,
+        0.26077510819727373
+      ]
+    },
+    "S10": {
+      "best_shift_to_s1": 0,
+      "raw_correlation": 0.2993856912969929,
+      "best_correlation": 0.2993856912969929,
+      "all_shift_correlations": [
+        0.2993856912969929,
+        -0.0022861862284736458,
+        0.12767091835430405,
+        0.06127764873853925,
+        -0.16147460017498505,
+        -0.0746134533407352,
+        -0.18940767285767598,
+        -0.06055234578796646
+      ]
+    }
+  },
+  "rep1_vs_rep2_shift_stability_to_s1": {
+    "S2": {
+      "1": {
+        "shift_to_s1_rep1": 7,
+        "correlation": 0.2680588979707008
+      },
+      "2": {
+        "shift_to_s1_rep1": 7,
+        "correlation": 0.23325360957268598
+      },
+      "same_shift_across_calibration_reps": true
+    },
+    "S3": {
+      "1": {
+        "shift_to_s1_rep1": 0,
+        "correlation": 0.39699210597371265
+      },
+      "2": {
+        "shift_to_s1_rep1": 0,
+        "correlation": 0.3425212702073645
+      },
+      "same_shift_across_calibration_reps": true
+    },
+    "S4": {
+      "1": {
+        "shift_to_s1_rep1": 0,
+        "correlation": 0.1810074390209536
+      },
+      "2": {
+        "shift_to_s1_rep1": 0,
+        "correlation": 0.2557589695303058
+      },
+      "same_shift_across_calibration_reps": true
+    },
+    "S5": {
+      "1": {
+        "shift_to_s1_rep1": 4,
+        "correlation": 0.15732449904163398
+      },
+      "2": {
+        "shift_to_s1_rep1": 4,
+        "correlation": 0.13620687160227868
+      },
+      "same_shift_across_calibration_reps": true
+    },
+    "S6": {
+      "1": {
+        "shift_to_s1_rep1": 7,
+        "correlation": 0.13404944169058278
+      },
+      "2": {
+        "shift_to_s1_rep1": 4,
+        "correlation": 0.26234429010006116
+      },
+      "same_shift_across_calibration_reps": false
+    },
+    "S7": {
+      "1": {
+        "shift_to_s1_rep1": 7,
+        "correlation": 0.14996329076026269
+      },
+      "2": {
+        "shift_to_s1_rep1": 1,
+        "correlation": 0.14896905133289462
+      },
+      "same_shift_across_calibration_reps": false
+    },
+    "S8": {
+      "1": {
+        "shift_to_s1_rep1": 7,
+        "correlation": 0.4574438879726285
+      },
+      "2": {
+        "shift_to_s1_rep1": 7,
+        "correlation": 0.47764626307414493
+      },
+      "same_shift_across_calibration_reps": true
+    },
+    "S9": {
+      "1": {
+        "shift_to_s1_rep1": 7,
+        "correlation": 0.19473192671515266
+      },
+      "2": {
+        "shift_to_s1_rep1": 7,
+        "correlation": 0.07581503625855278
+      },
+      "same_shift_across_calibration_reps": true
+    },
+    "S10": {
+      "1": {
+        "shift_to_s1_rep1": 0,
+        "correlation": 0.35086259428177885
+      },
+      "2": {
+        "shift_to_s1_rep1": 0,
+        "correlation": 0.28230382836880763
+      },
+      "same_shift_across_calibration_reps": true
+    }
+  },
+  "fixed_channel_gesture_profile_correlations": {
+    "channel9_pairwise_mean_sd": [
+      0.1544683499840013,
+      0.3811027222334356
+    ],
+    "channel10_pairwise_mean_sd": [
+      0.2704973742174325,
+      0.334008128871198
+    ]
+  },
+  "pairwise_details": [
+    {
+      "subject_a": "S1",
+      "subject_b": "S2",
+      "raw_ring_correlation": 0.09639503187781111,
+      "best_circular_shift_of_b": 7,
+      "best_shift_ring_correlation": 0.2520660788438719,
+      "all_shift_correlations": [
+        0.09639503187781111,
+        -0.03688291501877125,
+        0.020452157510958854,
+        -0.11582922354140149,
+        -0.12605918375189998,
+        -0.19953049090213007,
+        0.10938854498156088,
+        0.2520660788438719
+      ],
+      "channel9_gesture_profile_correlation": -0.12132679209981834,
+      "channel10_gesture_profile_correlation": 0.7802345380880029
+    },
+    {
+      "subject_a": "S1",
+      "subject_b": "S3",
+      "raw_ring_correlation": 0.32858866473408155,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.32858866473408155,
+      "all_shift_correlations": [
+        0.32858866473408155,
+        0.04137943097793687,
+        -0.11307680425310462,
+        -0.06828645508280644,
+        -0.05204034464140094,
+        -0.11695930625484485,
+        -0.10023145764729244,
+        0.08062627216743075
+      ],
+      "channel9_gesture_profile_correlation": 0.46311462795805836,
+      "channel10_gesture_profile_correlation": -0.15417159014493076
+    },
+    {
+      "subject_a": "S1",
+      "subject_b": "S4",
+      "raw_ring_correlation": 0.2403265646442075,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.2403265646442075,
+      "all_shift_correlations": [
+        0.2403265646442075,
+        0.14674021459799158,
+        0.05168433224548333,
+        -0.1648151610072829,
+        0.07100642500425637,
+        -0.05576497914779267,
+        -0.17803870961318496,
+        -0.1111386867236782
+      ],
+      "channel9_gesture_profile_correlation": 0.1000257226545289,
+      "channel10_gesture_profile_correlation": 0.21851563795630918
+    },
+    {
+      "subject_a": "S1",
+      "subject_b": "S5",
+      "raw_ring_correlation": 0.12178245934679885,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.12178245934679885,
+      "all_shift_correlations": [
+        0.12178245934679885,
+        0.10232169095781428,
+        -0.1073122194825046,
+        0.035866484080060726,
+        0.015018575522163015,
+        -0.2318185234634827,
+        0.0776738799888758,
+        -0.013532346949725391
+      ],
+      "channel9_gesture_profile_correlation": 0.209901207175803,
+      "channel10_gesture_profile_correlation": 0.6009571118931255
+    },
+    {
+      "subject_a": "S1",
+      "subject_b": "S6",
+      "raw_ring_correlation": 0.1461815159522598,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.1461815159522598,
+      "all_shift_correlations": [
+        0.1461815159522598,
+        -0.09497387817799248,
+        -0.057037864791976325,
+        -0.15579189813226565,
+        0.07844665341624862,
+        0.04264478975010796,
+        -0.06103810373740631,
+        0.10156878572102443
+      ],
+      "channel9_gesture_profile_correlation": 0.41603567470605707,
+      "channel10_gesture_profile_correlation": 0.3405091843982014
+    },
+    {
+      "subject_a": "S1",
+      "subject_b": "S7",
+      "raw_ring_correlation": 0.030816800489337732,
+      "best_circular_shift_of_b": 2,
+      "best_shift_ring_correlation": 0.1627881998230938,
+      "all_shift_correlations": [
+        0.030816800489337732,
+        0.150734289500483,
+        0.1627881998230938,
+        0.008205838577565957,
+        -0.06296397748926075,
+        -0.18803262781475355,
+        -0.14769326650511658,
+        0.04614474341865045
+      ],
+      "channel9_gesture_profile_correlation": 0.3843103788066433,
+      "channel10_gesture_profile_correlation": 0.42926045002634083
+    },
+    {
+      "subject_a": "S1",
+      "subject_b": "S8",
+      "raw_ring_correlation": 0.043221133980109384,
+      "best_circular_shift_of_b": 7,
+      "best_shift_ring_correlation": 0.5027912029784462,
+      "all_shift_correlations": [
+        0.043221133980109384,
+        0.2253959132645504,
+        -0.11752381997054871,
+        -0.048879324714610504,
+        -0.10913113715317742,
+        -0.3114642172778832,
+        -0.18440975110688604,
+        0.5027912029784462
+      ],
+      "channel9_gesture_profile_correlation": 0.6524197698842064,
+      "channel10_gesture_profile_correlation": 0.31864524127569627
+    },
+    {
+      "subject_a": "S1",
+      "subject_b": "S9",
+      "raw_ring_correlation": -0.002440697449669488,
+      "best_circular_shift_of_b": 7,
+      "best_shift_ring_correlation": 0.26077510819727373,
+      "all_shift_correlations": [
+        -0.002440697449669488,
+        -0.053068171213926464,
+        0.042114823325841565,
+        -0.08283476882385439,
+        -0.13873902846538108,
+        0.0005213347632438753,
+        -0.02632860033352779,
+        0.26077510819727373
+      ],
+      "channel9_gesture_profile_correlation": -0.4494674428990302,
+      "channel10_gesture_profile_correlation": 0.7706640502546432
+    },
+    {
+      "subject_a": "S1",
+      "subject_b": "S10",
+      "raw_ring_correlation": 0.2993856912969929,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.2993856912969929,
+      "all_shift_correlations": [
+        0.2993856912969929,
+        -0.0022861862284736458,
+        0.12767091835430405,
+        0.06127764873853925,
+        -0.16147460017498505,
+        -0.0746134533407352,
+        -0.18940767285767598,
+        -0.06055234578796646
+      ],
+      "channel9_gesture_profile_correlation": 0.414578269293972,
+      "channel10_gesture_profile_correlation": 0.38106612367266707
+    },
+    {
+      "subject_a": "S2",
+      "subject_b": "S3",
+      "raw_ring_correlation": 0.3037477271134642,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.5804846422022,
+      "all_shift_correlations": [
+        0.3037477271134642,
+        0.5804846422022,
+        0.010672015507740993,
+        -0.13428150666952074,
+        -0.2202681671218053,
+        -0.32991265335190384,
+        -0.19833293795544488,
+        -0.012109119724730302
+      ],
+      "channel9_gesture_profile_correlation": -0.019338313039789508,
+      "channel10_gesture_profile_correlation": -0.15661224170347046
+    },
+    {
+      "subject_a": "S2",
+      "subject_b": "S4",
+      "raw_ring_correlation": 0.02617792987312065,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.27309935906663574,
+      "all_shift_correlations": [
+        0.02617792987312065,
+        0.27309935906663574,
+        0.1519533603325155,
+        -0.03922165183241313,
+        -0.015179188663560647,
+        -0.1909661293875897,
+        -0.11972773504208735,
+        -0.08613594434662107
+      ],
+      "channel9_gesture_profile_correlation": 0.2000183636772895,
+      "channel10_gesture_profile_correlation": -0.09764762021104136
+    },
+    {
+      "subject_a": "S2",
+      "subject_b": "S5",
+      "raw_ring_correlation": 0.27633780781995776,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.4666607628178313,
+      "all_shift_correlations": [
+        0.27633780781995776,
+        0.4666607628178313,
+        0.20840280942008552,
+        -0.15835775817769196,
+        -0.13572901804986204,
+        -0.21785666941158002,
+        -0.3732876367444911,
+        -0.06617029767424942
+      ],
+      "channel9_gesture_profile_correlation": 0.302874097638988,
+      "channel10_gesture_profile_correlation": 0.39957833042673613
+    },
+    {
+      "subject_a": "S2",
+      "subject_b": "S6",
+      "raw_ring_correlation": 0.10796781046673566,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.42674276321080556,
+      "all_shift_correlations": [
+        0.10796781046673566,
+        0.42674276321080556,
+        0.08185185533243666,
+        -0.17552584808683042,
+        -0.25455874874268675,
+        -0.17358352326100568,
+        -0.004781634220352097,
+        -0.008112674699102887
+      ],
+      "channel9_gesture_profile_correlation": 0.2279981224038318,
+      "channel10_gesture_profile_correlation": 0.042864984021796164
+    },
+    {
+      "subject_a": "S2",
+      "subject_b": "S7",
+      "raw_ring_correlation": -0.0347252203574801,
+      "best_circular_shift_of_b": 2,
+      "best_shift_ring_correlation": 0.44433566783509915,
+      "all_shift_correlations": [
+        -0.0347252203574801,
+        0.29503310946927014,
+        0.44433566783509915,
+        0.16148629283480168,
+        -0.14270144608669677,
+        -0.27265240782273087,
+        -0.27389900517674076,
+        -0.17687699069552226
+      ],
+      "channel9_gesture_profile_correlation": 0.088694319155883,
+      "channel10_gesture_profile_correlation": 0.3990937033247744
+    },
+    {
+      "subject_a": "S2",
+      "subject_b": "S8",
+      "raw_ring_correlation": 0.231092543867681,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.4311837443777958,
+      "all_shift_correlations": [
+        0.231092543867681,
+        0.4311837443777958,
+        0.054559120725898115,
+        0.033803822302793315,
+        -0.16430887765321747,
+        -0.1687781457050683,
+        -0.2815119020978565,
+        -0.13604030581802593
+      ],
+      "channel9_gesture_profile_correlation": -0.2905393250765957,
+      "channel10_gesture_profile_correlation": 0.17039731112299708
+    },
+    {
+      "subject_a": "S2",
+      "subject_b": "S9",
+      "raw_ring_correlation": -0.028836609003913164,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.16854338382988995,
+      "all_shift_correlations": [
+        -0.028836609003913164,
+        0.16854338382988995,
+        0.12472113435107382,
+        -0.21597916654706023,
+        -0.01214823108631258,
+        -0.022531563991067677,
+        -0.04299266616998715,
+        0.029223718617377062
+      ],
+      "channel9_gesture_profile_correlation": -0.20677782410131718,
+      "channel10_gesture_profile_correlation": 0.5351949411977536
+    },
+    {
+      "subject_a": "S2",
+      "subject_b": "S10",
+      "raw_ring_correlation": 0.023771697098669716,
+      "best_circular_shift_of_b": 2,
+      "best_shift_ring_correlation": 0.38154389937559174,
+      "all_shift_correlations": [
+        0.023771697098669716,
+        0.34601163168373206,
+        0.38154389937559174,
+        -0.13611620423572748,
+        -0.12043723636497622,
+        -0.18314624019953507,
+        -0.17699914988987714,
+        -0.13462839746787783
+      ],
+      "channel9_gesture_profile_correlation": -0.00012044104466485551,
+      "channel10_gesture_profile_correlation": 0.13952132695004602
+    },
+    {
+      "subject_a": "S3",
+      "subject_b": "S4",
+      "raw_ring_correlation": 0.3799829415077793,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.3799829415077793,
+      "all_shift_correlations": [
+        0.3799829415077793,
+        0.19430489184338043,
+        -0.08280207469330043,
+        -0.0011426835262926215,
+        -0.07156966237070458,
+        -0.11441567306959897,
+        -0.20558522077552335,
+        -0.0987725189157398
+      ],
+      "channel9_gesture_profile_correlation": -0.041793086116782736,
+      "channel10_gesture_profile_correlation": 0.25613112181306097
+    },
+    {
+      "subject_a": "S3",
+      "subject_b": "S5",
+      "raw_ring_correlation": 0.3962526906182892,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.3962526906182892,
+      "all_shift_correlations": [
+        0.3962526906182892,
+        0.17872546762706293,
+        -0.0743430245135694,
+        -0.12040943834823939,
+        -0.20390194413863996,
+        -0.2270802158159299,
+        -0.045418734902530275,
+        0.09617519947355678
+      ],
+      "channel9_gesture_profile_correlation": -0.24246607283333618,
+      "channel10_gesture_profile_correlation": 0.14181395849559983
+    },
+    {
+      "subject_a": "S3",
+      "subject_b": "S6",
+      "raw_ring_correlation": 0.34994227575034803,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.34994227575034803,
+      "all_shift_correlations": [
+        0.34994227575034803,
+        0.09010612471509855,
+        -0.071581220248167,
+        -0.18106986719231866,
+        -0.12007352228863931,
+        -0.07149535696617786,
+        -0.030687999836934293,
+        0.03485956606679047
+      ],
+      "channel9_gesture_profile_correlation": 0.8983711685675506,
+      "channel10_gesture_profile_correlation": -0.5285453866196963
+    },
+    {
+      "subject_a": "S3",
+      "subject_b": "S7",
+      "raw_ring_correlation": 0.19676806758394785,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.33371988904142846,
+      "all_shift_correlations": [
+        0.19676806758394785,
+        0.33371988904142846,
+        0.255246697920767,
+        0.005150048296500196,
+        -0.29695375331477625,
+        -0.35720994420389124,
+        -0.13630160591967494,
+        -0.00041939940430088676
+      ],
+      "channel9_gesture_profile_correlation": 0.9424211647671938,
+      "channel10_gesture_profile_correlation": -0.027170300312731238
+    },
+    {
+      "subject_a": "S3",
+      "subject_b": "S8",
+      "raw_ring_correlation": 0.25152835894167297,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.25152835894167297,
+      "all_shift_correlations": [
+        0.25152835894167297,
+        0.02313682005463728,
+        0.06005338967286323,
+        -0.014648844421955604,
+        -0.22161780063332684,
+        -0.24516259402520318,
+        -0.041356262054251164,
+        0.18806693246556327
+      ],
+      "channel9_gesture_profile_correlation": 0.47264841501973975,
+      "channel10_gesture_profile_correlation": 0.4359762971924141
+    },
+    {
+      "subject_a": "S3",
+      "subject_b": "S9",
+      "raw_ring_correlation": 0.01845937838753857,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.2406942499408854,
+      "all_shift_correlations": [
+        0.01845937838753857,
+        0.2406942499408854,
+        -0.10405781102638624,
+        -0.18087862616150946,
+        -0.22364214836908863,
+        -0.14033450145812534,
+        0.22995501169030094,
+        0.15980444699638482
+      ],
+      "channel9_gesture_profile_correlation": -0.13795220349245577,
+      "channel10_gesture_profile_correlation": -0.2095726999422568
+    },
+    {
+      "subject_a": "S3",
+      "subject_b": "S10",
+      "raw_ring_correlation": 0.2645526379967453,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.4826973443486212,
+      "all_shift_correlations": [
+        0.2645526379967453,
+        0.4826973443486212,
+        -0.11825303016532963,
+        -0.16472008277161518,
+        -0.15385341185278004,
+        -0.1578899828871807,
+        -0.13290715672539624,
+        -0.019626317943064884
+      ],
+      "channel9_gesture_profile_correlation": 0.7064760945129962,
+      "channel10_gesture_profile_correlation": -0.16189680447243712
+    },
+    {
+      "subject_a": "S4",
+      "subject_b": "S5",
+      "raw_ring_correlation": 0.09938839968056609,
+      "best_circular_shift_of_b": 7,
+      "best_shift_ring_correlation": 0.11171446613872535,
+      "all_shift_correlations": [
+        0.09938839968056609,
+        -0.18084815102537807,
+        -0.1145769678406126,
+        0.03698510210069126,
+        0.0672226278493525,
+        0.0010887747361295308,
+        -0.02097425163947397,
+        0.11171446613872535
+      ],
+      "channel9_gesture_profile_correlation": -0.22579754796648016,
+      "channel10_gesture_profile_correlation": 0.17589270729181336
+    },
+    {
+      "subject_a": "S4",
+      "subject_b": "S6",
+      "raw_ring_correlation": 0.2591648010915852,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.2591648010915852,
+      "all_shift_correlations": [
+        0.2591648010915852,
+        -0.30543786135171486,
+        -0.35923840265509766,
+        -0.2434026575037887,
+        0.015113561773465496,
+        0.22393070379269545,
+        0.2111375446795948,
+        0.19873231017326032
+      ],
+      "channel9_gesture_profile_correlation": 0.09851012204572482,
+      "channel10_gesture_profile_correlation": 0.3666425567897233
+    },
+    {
+      "subject_a": "S4",
+      "subject_b": "S7",
+      "raw_ring_correlation": 0.371867763809784,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.3914894289146048,
+      "all_shift_correlations": [
+        0.371867763809784,
+        0.3914894289146048,
+        -0.020405373315641386,
+        -0.3231889573838819,
+        -0.31339029461590046,
+        -0.10441988782141655,
+        -0.023997647611877126,
+        0.02204496802432872
+      ],
+      "channel9_gesture_profile_correlation": -0.19917155635406988,
+      "channel10_gesture_profile_correlation": -0.1841899288959517
+    },
+    {
+      "subject_a": "S4",
+      "subject_b": "S8",
+      "raw_ring_correlation": 0.21583387245219082,
+      "best_circular_shift_of_b": 7,
+      "best_shift_ring_correlation": 0.3660090861434765,
+      "all_shift_correlations": [
+        0.21583387245219082,
+        -0.06900364927511438,
+        -0.035622196241691016,
+        0.022070550253099785,
+        -0.25838428241345207,
+        -0.13570708265114614,
+        -0.1051962982673636,
+        0.3660090861434765
+      ],
+      "channel9_gesture_profile_correlation": -0.35548383819829177,
+      "channel10_gesture_profile_correlation": 0.3571938680676455
+    },
+    {
+      "subject_a": "S4",
+      "subject_b": "S9",
+      "raw_ring_correlation": -0.05079531347410599,
+      "best_circular_shift_of_b": 5,
+      "best_shift_ring_correlation": 0.2416482587875962,
+      "all_shift_correlations": [
+        -0.05079531347410599,
+        -0.001330448164168126,
+        -0.10750890494043212,
+        -0.08645794002323487,
+        -0.12403622441805325,
+        0.2416482587875962,
+        0.19578269682083707,
+        -0.06730212458843894
+      ],
+      "channel9_gesture_profile_correlation": -0.18224021650647085,
+      "channel10_gesture_profile_correlation": 0.21888900369375613
+    },
+    {
+      "subject_a": "S4",
+      "subject_b": "S10",
+      "raw_ring_correlation": 0.2567212872495631,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.3862532997342957,
+      "all_shift_correlations": [
+        0.2567212872495631,
+        0.3862532997342957,
+        0.006303868260127179,
+        -0.13813688049918657,
+        -0.15912813363322043,
+        -0.15685348127082988,
+        -0.05841389595685946,
+        -0.1367460638838897
+      ],
+      "channel9_gesture_profile_correlation": 0.11528293989588338,
+      "channel10_gesture_profile_correlation": 0.2882627513655923
+    },
+    {
+      "subject_a": "S5",
+      "subject_b": "S6",
+      "raw_ring_correlation": 0.41037205347568556,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.41037205347568556,
+      "all_shift_correlations": [
+        0.41037205347568556,
+        0.3154894260508581,
+        0.017746721494497214,
+        -0.27678687328146134,
+        -0.28056993382691,
+        -0.16519893841580383,
+        -0.07511614685328288,
+        0.05406369135641715
+      ],
+      "channel9_gesture_profile_correlation": -0.18594975469213232,
+      "channel10_gesture_profile_correlation": -0.11838383603188177
+    },
+    {
+      "subject_a": "S5",
+      "subject_b": "S7",
+      "raw_ring_correlation": 0.24395892255553528,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.4965203388197741,
+      "all_shift_correlations": [
+        0.24395892255553528,
+        0.4965203388197741,
+        0.2740030533293504,
+        -0.14548986159600222,
+        -0.35048462911268013,
+        -0.27475904665059486,
+        -0.14836938425648988,
+        -0.09537939308889253
+      ],
+      "channel9_gesture_profile_correlation": -0.104571409141508,
+      "channel10_gesture_profile_correlation": 0.7280643392562105
+    },
+    {
+      "subject_a": "S5",
+      "subject_b": "S8",
+      "raw_ring_correlation": 0.3767343532022642,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.3767343532022642,
+      "all_shift_correlations": [
+        0.3767343532022642,
+        0.19621433596868496,
+        -0.08766507001749017,
+        -0.037560706465132064,
+        -0.09515396261544927,
+        -0.22783762797816373,
+        -0.15768952720094553,
+        0.032958205106231604
+      ],
+      "channel9_gesture_profile_correlation": 0.07731609212856527,
+      "channel10_gesture_profile_correlation": 0.8178175088338475
+    },
+    {
+      "subject_a": "S5",
+      "subject_b": "S9",
+      "raw_ring_correlation": 0.286193289346555,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.3346176839294763,
+      "all_shift_correlations": [
+        0.286193289346555,
+        0.3346176839294763,
+        -0.0075267427960154145,
+        -0.22626643709123156,
+        -0.26508845470280723,
+        -0.07163269556642679,
+        -0.029511456187281026,
+        -0.020785186932269335
+      ],
+      "channel9_gesture_profile_correlation": -0.09735395658027127,
+      "channel10_gesture_profile_correlation": 0.6914577936784913
+    },
+    {
+      "subject_a": "S5",
+      "subject_b": "S10",
+      "raw_ring_correlation": 0.17933339339610868,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.2941821948394194,
+      "all_shift_correlations": [
+        0.17933339339610868,
+        0.2941821948394194,
+        0.08051333027424139,
+        -0.1802112225841709,
+        -0.15810149008145788,
+        -0.09191958959962779,
+        -0.11663877128936571,
+        -0.007157844955147139
+      ],
+      "channel9_gesture_profile_correlation": 0.04907349688727527,
+      "channel10_gesture_profile_correlation": 0.7847734434571519
+    },
+    {
+      "subject_a": "S6",
+      "subject_b": "S7",
+      "raw_ring_correlation": 0.30245310672485876,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.4700609354429083,
+      "all_shift_correlations": [
+        0.30245310672485876,
+        0.4700609354429083,
+        0.2831340362221234,
+        -0.02922920547769759,
+        -0.12213220079932749,
+        -0.29729827148202775,
+        -0.42310203120283696,
+        -0.1838863694280006
+      ],
+      "channel9_gesture_profile_correlation": 0.908122960809089,
+      "channel10_gesture_profile_correlation": -0.18940706314333156
+    },
+    {
+      "subject_a": "S6",
+      "subject_b": "S8",
+      "raw_ring_correlation": 0.2056579812542586,
+      "best_circular_shift_of_b": 2,
+      "best_shift_ring_correlation": 0.2637839850714537,
+      "all_shift_correlations": [
+        0.2056579812542586,
+        0.05094731200418545,
+        0.2637839850714537,
+        0.08649700541337761,
+        -0.2047435525446134,
+        -0.2041912943141222,
+        -0.2772414616654833,
+        0.07929002478094359
+      ],
+      "channel9_gesture_profile_correlation": 0.4498289684648862,
+      "channel10_gesture_profile_correlation": -0.2711726392623852
+    },
+    {
+      "subject_a": "S6",
+      "subject_b": "S9",
+      "raw_ring_correlation": 0.3007722780635698,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.3007722780635698,
+      "all_shift_correlations": [
+        0.3007722780635698,
+        0.17727337937799845,
+        -0.08279645358282933,
+        -0.13085867446177657,
+        -0.2806163635456654,
+        -0.06698671995098317,
+        -0.019215052718388748,
+        0.10242760681807496
+      ],
+      "channel9_gesture_profile_correlation": -0.21717827747966448,
+      "channel10_gesture_profile_correlation": 0.254903003196141
+    },
+    {
+      "subject_a": "S6",
+      "subject_b": "S10",
+      "raw_ring_correlation": -0.04597308523357361,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.19899704997466722,
+      "all_shift_correlations": [
+        -0.04597308523357361,
+        0.19899704997466722,
+        -0.09837979755558064,
+        0.07126893415413031,
+        0.17418341884380406,
+        0.01216112582692909,
+        -0.1009131254731107,
+        -0.2113445205372658
+      ],
+      "channel9_gesture_profile_correlation": 0.698689848589564,
+      "channel10_gesture_profile_correlation": -0.015442521928465416
+    },
+    {
+      "subject_a": "S7",
+      "subject_b": "S8",
+      "raw_ring_correlation": 0.3762046392735428,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.3762046392735428,
+      "all_shift_correlations": [
+        0.3762046392735428,
+        0.009589202129811748,
+        -0.05674616051204381,
+        -0.25541371917278805,
+        -0.3805146504331242,
+        -0.15588011774614718,
+        0.11729631182016378,
+        0.3454644946405848
+      ],
+      "channel9_gesture_profile_correlation": 0.5936250889084763,
+      "channel10_gesture_profile_correlation": 0.46588751242056836
+    },
+    {
+      "subject_a": "S7",
+      "subject_b": "S9",
+      "raw_ring_correlation": 0.37507464071763635,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.37507464071763635,
+      "all_shift_correlations": [
+        0.37507464071763635,
+        -0.07887241441400192,
+        -0.3246805238150349,
+        -0.132532311252121,
+        -0.10319939018767145,
+        -0.04228858080959975,
+        0.13647456613453798,
+        0.17002401362625474
+      ],
+      "channel9_gesture_profile_correlation": -0.12196725236781535,
+      "channel10_gesture_profile_correlation": 0.5414652073250078
+    },
+    {
+      "subject_a": "S7",
+      "subject_b": "S10",
+      "raw_ring_correlation": 0.4069658481199726,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.4069658481199726,
+      "all_shift_correlations": [
+        0.4069658481199726,
+        0.18285801065035237,
+        -0.10124963526915742,
+        -0.23946885292327902,
+        -0.19485252157626784,
+        -0.1402296966446411,
+        -0.08382322377754098,
+        0.1698000714205613
+      ],
+      "channel9_gesture_profile_correlation": 0.7705579982626294,
+      "channel10_gesture_profile_correlation": 0.6336285540945082
+    },
+    {
+      "subject_a": "S8",
+      "subject_b": "S9",
+      "raw_ring_correlation": 0.303651021116478,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.303651021116478,
+      "all_shift_correlations": [
+        0.303651021116478,
+        0.09903286628255092,
+        -0.1835564864194082,
+        -0.04578343207362136,
+        -0.04238025858805751,
+        -0.18163153905315496,
+        0.0687792622452608,
+        -0.018111433510047705
+      ],
+      "channel9_gesture_profile_correlation": -0.38913188093891893,
+      "channel10_gesture_profile_correlation": 0.27987798017210697
+    },
+    {
+      "subject_a": "S8",
+      "subject_b": "S10",
+      "raw_ring_correlation": 0.10795578006486192,
+      "best_circular_shift_of_b": 1,
+      "best_shift_ring_correlation": 0.3701903973106004,
+      "all_shift_correlations": [
+        0.10795578006486192,
+        0.3701903973106004,
+        0.033821080610424825,
+        -0.07918740058830014,
+        -0.1881204233098736,
+        -0.23512954576331196,
+        -0.10990865084263475,
+        0.10037876251823312
+      ],
+      "channel9_gesture_profile_correlation": 0.557694504692794,
+      "channel10_gesture_profile_correlation": 0.5825273340108892
+    },
+    {
+      "subject_a": "S9",
+      "subject_b": "S10",
+      "raw_ring_correlation": 0.3203258150732139,
+      "best_circular_shift_of_b": 0,
+      "best_shift_ring_correlation": 0.3203258150732139,
+      "all_shift_correlations": [
+        0.3203258150732139,
+        0.05287495483582054,
+        -0.03980989841733354,
+        0.05426330772406724,
+        -0.10384939231113297,
+        -0.03640578741158901,
+        -0.13160927351192486,
+        -0.1157897259811214
+      ],
+      "channel9_gesture_profile_correlation": -0.25888647669815673,
+      "channel10_gesture_profile_correlation": 0.7388865966894202
+    }
+  ],
+  "raw_ring_mean_profile": [
+    [
+      0.1298768598431236,
+      0.14694580905813553,
+      0.1250825954823867,
+      0.13089166669085733,
+      0.13107062961638058,
+      0.0989011496924772,
+      0.12613151063754763,
+      0.1110997789790914
+    ],
+    [
+      0.16153271632306465,
+      0.29858153126637904,
+      0.12326684399896207,
+      0.05716227954850693,
+      0.0638814690763652,
+      0.07979478387703168,
+      0.11447443039684109,
+      0.10130594551284929
+    ],
+    [
+      0.1871827906182914,
+      0.12740471964372885,
+      0.12148640047047025,
+      0.13053514514364634,
+      0.10659204956130228,
+      0.0793246742010532,
+      0.11604774026331081,
+      0.1314264800981969
+    ],
+    [
+      0.10540079585692777,
+      0.1089894966255697,
+      0.08252324308004326,
+      0.07489596681799562,
+      0.13535332315071597,
+      0.17636088095093597,
+      0.1819248127387309,
+      0.1345514807790808
+    ],
+    [
+      0.15004396521275487,
+      0.09586693414904048,
+      0.1569865843896596,
+      0.12524548938156588,
+      0.09436904461821626,
+      0.10065706254607096,
+      0.14032448186539287,
+      0.13650643783729913
+    ],
+    [
+      0.16451030454837134,
+      0.07059436787181977,
+      0.07263998954350279,
+      0.12747576638542013,
+      0.10788718815015548,
+      0.13443414822411326,
+      0.1644277561200218,
+      0.15803047915659546
+    ],
+    [
+      0.13973954472692618,
+      0.10668054217269862,
+      0.10232785652588863,
+      0.12553600311603139,
+      0.11737351123184983,
+      0.1202728091230929,
+      0.15359547995684603,
+      0.13447425314666633
+    ],
+    [
+      0.14867466961768622,
+      0.06211836145295485,
+      0.07881270656398677,
+      0.1262049973445893,
+      0.10930307148184577,
+      0.1300631547028644,
+      0.1421783210554306,
+      0.20264471778064214
+    ],
+    [
+      0.2089022133007885,
+      0.13060439350096548,
+      0.11128232698478957,
+      0.12468316277958862,
+      0.08249367240378731,
+      0.0682533924905242,
+      0.09643503757240857,
+      0.1773458009671478
+    ],
+    [
+      0.26022376397521985,
+      0.1200709974457644,
+      0.09785555936649849,
+      0.08530810635389906,
+      0.06807106792794441,
+      0.06246365145108723,
+      0.10507253591568322,
+      0.20093431756390326
+    ],
+    [
+      0.1713979026819334,
+      0.19810215412531954,
+      0.12029910837966,
+      0.09584664025952941,
+      0.0734466632182737,
+      0.059160446005475584,
+      0.07577523286207591,
+      0.20597185246773245
+    ],
+    [
+      0.18628766394993201,
+      0.14491947365492994,
+      0.16693405574236286,
+      0.1104275970858715,
+      0.08154884506541502,
+      0.062306711521337786,
+      0.07493304314094287,
+      0.17264260983920804
+    ]
+  ],
+  "s1_aligned_ring_mean_profile_visualization_only": [
+    [
+      0.1507852852534694,
+      0.14275399681319445,
+      0.12394549695353456,
+      0.1224472614517634,
+      0.12457149221380606,
+      0.10620319945043107,
+      0.12128226022323944,
+      0.1080110076405616
+    ],
+    [
+      0.14579131614432056,
+      0.30886480343491307,
+      0.10777688384389295,
+      0.05431516191870972,
+      0.056346488571546685,
+      0.09923815422547011,
+      0.09857889108013126,
+      0.12908830078101557
+    ],
+    [
+      0.145085910240265,
+      0.15935686979509184,
+      0.12403531324951891,
+      0.13016748322994187,
+      0.11103789753428668,
+      0.0773264565943578,
+      0.10907467560776822,
+      0.14391539374876974
+    ],
+    [
+      0.10094705858099988,
+      0.12270821843275956,
+      0.0774855624281145,
+      0.0847971694393961,
+      0.13736529124789104,
+      0.16510694193833675,
+      0.181260149598918,
+      0.13032960833358415
+    ],
+    [
+      0.11876948113887109,
+      0.07723741468545912,
+      0.17256775964150223,
+      0.14638339212624632,
+      0.09233505337762045,
+      0.10192298612029131,
+      0.15101201949097653,
+      0.13977189341903298
+    ],
+    [
+      0.11039765342023541,
+      0.08821376520070265,
+      0.12368195940758894,
+      0.10444601290312198,
+      0.08696670468226261,
+      0.1387287450930008,
+      0.1679423351206179,
+      0.17962282417246972
+    ],
+    [
+      0.15317229993765633,
+      0.07458021439104842,
+      0.14005799389223145,
+      0.12505003731993544,
+      0.09695941556925652,
+      0.11761993231782804,
+      0.1502019326494602,
+      0.14235817392258351
+    ],
+    [
+      0.11096277859646378,
+      0.054082860084506724,
+      0.12047114962631303,
+      0.09782983203101006,
+      0.10164775993810612,
+      0.11910889207607363,
+      0.17094929347948357,
+      0.22494743416804308
+    ],
+    [
+      0.13708073975397628,
+      0.13392256104822192,
+      0.13092621208309213,
+      0.1250497056102496,
+      0.08259241554103723,
+      0.07169048871369073,
+      0.08994829779887027,
+      0.2287895794508618
+    ],
+    [
+      0.23659070662711912,
+      0.11943588477625308,
+      0.10866914464031303,
+      0.08311680575126867,
+      0.06860009962163398,
+      0.08498346965539663,
+      0.07721256178951662,
+      0.2213913271384988
+    ],
+    [
+      0.14702987727857922,
+      0.20433702093949951,
+      0.11759998536091598,
+      0.08394021305187407,
+      0.06810080764211071,
+      0.07552994489735856,
+      0.09452146465707031,
+      0.20894068617259162
+    ],
+    [
+      0.17555379324502926,
+      0.18901778439151115,
+      0.12709117104005727,
+      0.07789478211919794,
+      0.09509912169349038,
+      0.0682070001381682,
+      0.10305719689214421,
+      0.16407915048040161
+    ]
+  ],
+  "fixed_channel9_10_mean_profile": [
+    [
+      0.3587355047735694,
+      0.36245391871683014
+    ],
+    [
+      0.597585305359655,
+      0.8042129415582799
+    ],
+    [
+      0.7471186505303058,
+      0.5526952558507009
+    ],
+    [
+      0.6248028129315379,
+      0.5700676304277114
+    ],
+    [
+      1.4665856987327708,
+      0.539221512884753
+    ],
+    [
+      0.5650627851333658,
+      1.2948337020331866
+    ],
+    [
+      0.7144514099561511,
+      1.2891850331440655
+    ],
+    [
+      0.5337146251500196,
+      0.9829095699304885
+    ],
+    [
+      0.6508839830902209,
+      0.781545600093027
+    ],
+    [
+      0.27666908122481376,
+      0.3709739495573109
+    ],
+    [
+      0.5167094722592229,
+      0.7314770882292877
+    ],
+    [
+      0.6333068026560988,
+      0.5276916103884197
+    ]
+  ],
+  "limitation": "A best pattern shift is not proof of anatomical alignment. S1 is an arbitrary reference, and the dataset lacks per-subject forearm orientation labels. Prior g01-only shift lowered LOSO classification performance; this profile-similarity analysis does not replace the required LOSO classifier comparison."
+}

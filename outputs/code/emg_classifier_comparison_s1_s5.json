@@ -1,0 +1,298 @@
+{
+  "dataset": "Ninapro DB1 E1 (Exercise A), S1-S5; cached recordings",
+  "windows": 13875,
+  "subjects": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5"
+  ],
+  "features": "same supplied 50 original features per window (MAV, RMS, waveform length, variance, mean-frequency)",
+  "classifier_comparison_count": 4,
+  "model_notes": {
+    "Random Forest (supplied baseline)": "project default: 200 trees, balanced class weights, seed 0",
+    "Balanced distance-weighted k-NN (k=7)": "standardized within fold; neighbor votes weighted by inverse training class frequency",
+    "Linear SVM (class-weight balanced)": "standardized within fold; C=1.0; balanced class weights",
+    "Histogram gradient boosting (balanced)": "25 iterations, 15 max leaf nodes, balanced class weights, early stopping off; no hyperparameter search (kept compact for runtime)"
+  },
+  "validation": {
+    "within_subject": "GroupKFold by repetition separately within each subject",
+    "new_subject": "LeaveOneGroupOut by subject",
+    "preprocessing": "KNN/SVM scaling is fit inside each training fold; all features use the same folds and labels."
+  },
+  "results": {
+    "within_subject": {
+      "Random Forest (supplied baseline)": {
+        "pooled_macro_f1": 0.7829494221376231,
+        "mean_subject_macro_f1": 0.7881876073407602,
+        "sd_subject_macro_f1": 0.049138814842535856,
+        "subject_macro_f1_range": [
+          0.7419057176622953,
+          0.882578541956384
+        ],
+        "mean_subject_kappa": 0.7700567869980043,
+        "sd_subject_kappa": 0.05444174129426318,
+        "per_subject": {
+          "S1": {
+            "macro_f1": 0.7810701501404193,
+            "cohens_kappa": 0.7672111661144941
+          },
+          "S2": {
+            "macro_f1": 0.7757739060613176,
+            "cohens_kappa": 0.7597289162304651
+          },
+          "S3": {
+            "macro_f1": 0.882578541956384,
+            "cohens_kappa": 0.8725579923587785
+          },
+          "S4": {
+            "macro_f1": 0.7419057176622953,
+            "cohens_kappa": 0.715181755278346
+          },
+          "S5": {
+            "macro_f1": 0.7596097208833849,
+            "cohens_kappa": 0.735604105007938
+          }
+        }
+      },
+      "Balanced distance-weighted k-NN (k=7)": {
+        "pooled_macro_f1": 0.6618917197110836,
+        "mean_subject_macro_f1": 0.6723156121670146,
+        "sd_subject_macro_f1": 0.05440889045816806,
+        "subject_macro_f1_range": [
+          0.5881404602266792,
+          0.7597848525959073
+        ],
+        "mean_subject_kappa": 0.6397728987501863,
+        "sd_subject_kappa": 0.06116513638189264,
+        "per_subject": {
+          "S1": {
+            "macro_f1": 0.6773148385313444,
+            "cohens_kappa": 0.6437772287497878
+          },
+          "S2": {
+            "macro_f1": 0.6664469240799414,
+            "cohens_kappa": 0.6395164039453091
+          },
+          "S3": {
+            "macro_f1": 0.7597848525959073,
+            "cohens_kappa": 0.7354751321389086
+          },
+          "S4": {
+            "macro_f1": 0.6698909854012007,
+            "cohens_kappa": 0.637931544081751
+          },
+          "S5": {
+            "macro_f1": 0.5881404602266792,
+            "cohens_kappa": 0.5421641848351748
+          }
+        }
+      },
+      "Linear SVM (class-weight balanced)": {
+        "pooled_macro_f1": 0.7531013345611358,
+        "mean_subject_macro_f1": 0.7581978211168872,
+        "sd_subject_macro_f1": 0.04662911581292409,
+        "subject_macro_f1_range": [
+          0.7102308240056235,
+          0.8463186308678244
+        ],
+        "mean_subject_kappa": 0.7378835047203769,
+        "sd_subject_kappa": 0.05226712581151443,
+        "per_subject": {
+          "S1": {
+            "macro_f1": 0.7508976577686272,
+            "cohens_kappa": 0.7344292995768662
+          },
+          "S2": {
+            "macro_f1": 0.7520736360273746,
+            "cohens_kappa": 0.7312069726712411
+          },
+          "S3": {
+            "macro_f1": 0.8463186308678244,
+            "cohens_kappa": 0.8352035041094542
+          },
+          "S4": {
+            "macro_f1": 0.7314683569149864,
+            "cohens_kappa": 0.7071455564629612
+          },
+          "S5": {
+            "macro_f1": 0.7102308240056235,
+            "cohens_kappa": 0.681432190781362
+          }
+        }
+      },
+      "Histogram gradient boosting (balanced)": {
+        "pooled_macro_f1": 0.7653067860754669,
+        "mean_subject_macro_f1": 0.7697272380483712,
+        "sd_subject_macro_f1": 0.046888867826624415,
+        "subject_macro_f1_range": [
+          0.720891048805409,
+          0.8577730941657498
+        ],
+        "mean_subject_kappa": 0.7502572090253349,
+        "sd_subject_kappa": 0.05285782816075229,
+        "per_subject": {
+          "S1": {
+            "macro_f1": 0.771526638967217,
+            "cohens_kappa": 0.7567626756076248
+          },
+          "S2": {
+            "macro_f1": 0.751638672569766,
+            "cohens_kappa": 0.7312259264971155
+          },
+          "S3": {
+            "macro_f1": 0.8577730941657498,
+            "cohens_kappa": 0.8479951950078948
+          },
+          "S4": {
+            "macro_f1": 0.720891048805409,
+            "cohens_kappa": 0.693831422235039
+          },
+          "S5": {
+            "macro_f1": 0.7468067357337143,
+            "cohens_kappa": 0.7214708257789997
+          }
+        }
+      }
+    },
+    "new_subject": {
+      "Random Forest (supplied baseline)": {
+        "pooled_macro_f1": 0.1905931964207798,
+        "mean_subject_macro_f1": 0.15787110100622262,
+        "sd_subject_macro_f1": 0.038530865264012316,
+        "subject_macro_f1_range": [
+          0.09314783672796695,
+          0.20941083363917598
+        ],
+        "mean_subject_kappa": 0.119490365775304,
+        "sd_subject_kappa": 0.032269511298967615,
+        "per_subject": {
+          "S1": {
+            "macro_f1": 0.20941083363917598,
+            "cohens_kappa": 0.17212885082207052
+          },
+          "S2": {
+            "macro_f1": 0.09314783672796695,
+            "cohens_kappa": 0.08812661254739051
+          },
+          "S3": {
+            "macro_f1": 0.1788972705350328,
+            "cohens_kappa": 0.1188548205880331
+          },
+          "S4": {
+            "macro_f1": 0.16118993474648882,
+            "cohens_kappa": 0.13405771424350055
+          },
+          "S5": {
+            "macro_f1": 0.14670962938244855,
+            "cohens_kappa": 0.08428383067552536
+          }
+        }
+      },
+      "Balanced distance-weighted k-NN (k=7)": {
+        "pooled_macro_f1": 0.1799714667370539,
+        "mean_subject_macro_f1": 0.16072681567523978,
+        "sd_subject_macro_f1": 0.03301418212870404,
+        "subject_macro_f1_range": [
+          0.12325182427430807,
+          0.21393784064187785
+        ],
+        "mean_subject_kappa": 0.1010536484012089,
+        "sd_subject_kappa": 0.03395967092938231,
+        "per_subject": {
+          "S1": {
+            "macro_f1": 0.1416231140502058,
+            "cohens_kappa": 0.07815896634075059
+          },
+          "S2": {
+            "macro_f1": 0.12325182427430807,
+            "cohens_kappa": 0.06125739406741748
+          },
+          "S3": {
+            "macro_f1": 0.18294441384812496,
+            "cohens_kappa": 0.11891119500339364
+          },
+          "S4": {
+            "macro_f1": 0.14187688556168226,
+            "cohens_kappa": 0.0893054524607586
+          },
+          "S5": {
+            "macro_f1": 0.21393784064187785,
+            "cohens_kappa": 0.15763523413372416
+          }
+        }
+      },
+      "Linear SVM (class-weight balanced)": {
+        "pooled_macro_f1": 0.18633289374701623,
+        "mean_subject_macro_f1": 0.15025596721241322,
+        "sd_subject_macro_f1": 0.058605458000554334,
+        "subject_macro_f1_range": [
+          0.05336737312287599,
+          0.234351018567205
+        ],
+        "mean_subject_kappa": 0.12947699532820053,
+        "sd_subject_kappa": 0.06733665673798359,
+        "per_subject": {
+          "S1": {
+            "macro_f1": 0.234351018567205,
+            "cohens_kappa": 0.24093316228675787
+          },
+          "S2": {
+            "macro_f1": 0.05336737312287599,
+            "cohens_kappa": 0.0389826001022171
+          },
+          "S3": {
+            "macro_f1": 0.17533719325165018,
+            "cohens_kappa": 0.13982073867851774
+          },
+          "S4": {
+            "macro_f1": 0.14198377759349548,
+            "cohens_kappa": 0.14086497852212554
+          },
+          "S5": {
+            "macro_f1": 0.14624047352683942,
+            "cohens_kappa": 0.08678349705138444
+          }
+        }
+      },
+      "Histogram gradient boosting (balanced)": {
+        "pooled_macro_f1": 0.17729553019197727,
+        "mean_subject_macro_f1": 0.14674495312263458,
+        "sd_subject_macro_f1": 0.05651488908093889,
+        "subject_macro_f1_range": [
+          0.06570186021670199,
+          0.21372110373033407
+        ],
+        "mean_subject_kappa": 0.10876320188764768,
+        "sd_subject_kappa": 0.06249776726831784,
+        "per_subject": {
+          "S1": {
+            "macro_f1": 0.20816547532339255,
+            "cohens_kappa": 0.17773965106166478
+          },
+          "S2": {
+            "macro_f1": 0.06570186021670199,
+            "cohens_kappa": 0.005141210926140283
+          },
+          "S3": {
+            "macro_f1": 0.21372110373033407,
+            "cohens_kappa": 0.1654157825884831
+          },
+          "S4": {
+            "macro_f1": 0.11973541138320522,
+            "cohens_kappa": 0.08068752329379791
+          },
+          "S5": {
+            "macro_f1": 0.12640091495953903,
+            "cohens_kappa": 0.11483184156815229
+          }
+        }
+      }
+    }
+  },
+  "heatmap": "../visuals/emg_gesture_channel_rms_heatmap_s1_s5.png",
+  "heatmap_interpretation": "Each cell is mean window RMS for one gesture/channel, z-scored across gestures within that subject and channel; group panel averages these subject-level z-scores.",
+  "caution": "Only five subjects; compare per-subject spread, and treat these scores as exploratory rather than a definitive winner. The features come from the supplied rectified low-pass envelope.",
+  "report": "emg_classifier_comparison_s1_s5.json"
+}

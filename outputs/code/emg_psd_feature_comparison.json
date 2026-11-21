@@ -1,0 +1,130 @@
+{
+  "dataset": "Ninapro DB1 E1 (Exercise A), S1-S5",
+  "sampling_rate_hz": 100,
+  "window_ms": 200,
+  "step_ms": 150,
+  "windows": 13875,
+  "shared_gesture_repetition_units_for_plot": 120,
+  "feature_sets": {
+    "original": "50 features: MAV, RMS, waveform length, variance, mean-frequency; 5/channel",
+    "psd": "50 features: summed Welch PSD in 0-10, 10-20, 20-30, 30-40, 40-50 Hz bands; 5/channel",
+    "combined": "original 50 + PSD 50"
+  },
+  "classifier": "same supplied balanced Random Forest (50 trees, seed 0) for all feature sets; reduced from 200 trees to keep the six-run comparison practical",
+  "results": {
+    "within_subject": {
+      "Original time-domain + mean-frequency": {
+        "pooled_macro_f1": 0.776136365058055,
+        "mean_subject_macro_f1": 0.7805943970790226,
+        "sd_subject_macro_f1": 0.04690156991114862,
+        "subject_macro_f1_range": [
+          0.7397772253692264,
+          0.8717470618649701
+        ],
+        "mean_subject_kappa": 0.7622289599341101,
+        "sd_subject_kappa": 0.05182998719306048,
+        "subject_macro_f1": {
+          "S1": 0.7723832808929565,
+          "S2": 0.7654178905602919,
+          "S3": 0.8717470618649701,
+          "S4": 0.7397772253692264,
+          "S5": 0.7536465267076675
+        }
+      },
+      "PSD bandpower (5 x 10 Hz bands/channel)": {
+        "pooled_macro_f1": 0.667650612949768,
+        "mean_subject_macro_f1": 0.6743759344436195,
+        "sd_subject_macro_f1": 0.06197523691005501,
+        "subject_macro_f1_range": [
+          0.6162144368613395,
+          0.784288294302864
+        ],
+        "mean_subject_kappa": 0.6465660253756815,
+        "sd_subject_kappa": 0.06827468674976539,
+        "subject_macro_f1": {
+          "S1": 0.6998298432824096,
+          "S2": 0.6162144368613395,
+          "S3": 0.784288294302864,
+          "S4": 0.6432893150727047,
+          "S5": 0.6282577826987801
+        }
+      },
+      "Original + PSD bandpower": {
+        "pooled_macro_f1": 0.7607735192944793,
+        "mean_subject_macro_f1": 0.7658159785132636,
+        "sd_subject_macro_f1": 0.04757740812231919,
+        "subject_macro_f1_range": [
+          0.7236023168959442,
+          0.8571735015175682
+        ],
+        "mean_subject_kappa": 0.7460696454990897,
+        "sd_subject_kappa": 0.0532307670953212,
+        "subject_macro_f1": {
+          "S1": 0.7596580386920673,
+          "S2": 0.7550011175682024,
+          "S3": 0.8571735015175682,
+          "S4": 0.7236023168959442,
+          "S5": 0.7336449178925357
+        }
+      }
+    },
+    "new_subject": {
+      "Original time-domain + mean-frequency": {
+        "pooled_macro_f1": 0.18773974704932472,
+        "mean_subject_macro_f1": 0.15676220262249066,
+        "sd_subject_macro_f1": 0.04045168235758116,
+        "subject_macro_f1_range": [
+          0.08036675509909835,
+          0.19702187673066798
+        ],
+        "mean_subject_kappa": 0.1142688478105763,
+        "sd_subject_kappa": 0.03118043973613645,
+        "subject_macro_f1": {
+          "S1": 0.19702187673066798,
+          "S2": 0.08036675509909835,
+          "S3": 0.17794959562344312,
+          "S4": 0.17329052463547778,
+          "S5": 0.15518226102376595
+        }
+      },
+      "PSD bandpower (5 x 10 Hz bands/channel)": {
+        "pooled_macro_f1": 0.16771881784281475,
+        "mean_subject_macro_f1": 0.13670247519443346,
+        "sd_subject_macro_f1": 0.030437260683989924,
+        "subject_macro_f1_range": [
+          0.08148903494766936,
+          0.17109422095852642
+        ],
+        "mean_subject_kappa": 0.09461971761479335,
+        "sd_subject_kappa": 0.023041769845056983,
+        "subject_macro_f1": {
+          "S1": 0.15244609589190608,
+          "S2": 0.08148903494766936,
+          "S3": 0.17109422095852642,
+          "S4": 0.14760999521693594,
+          "S5": 0.13087302895712946
+        }
+      },
+      "Original + PSD bandpower": {
+        "pooled_macro_f1": 0.18694957603453743,
+        "mean_subject_macro_f1": 0.1549809036304057,
+        "sd_subject_macro_f1": 0.036890855617052826,
+        "subject_macro_f1_range": [
+          0.0853803897966678,
+          0.19225797832879854
+        ],
+        "mean_subject_kappa": 0.11334048862301734,
+        "sd_subject_kappa": 0.02644107205708725,
+        "subject_macro_f1": {
+          "S1": 0.19225797832879854,
+          "S2": 0.0853803897966678,
+          "S3": 0.176296229998991,
+          "S4": 0.15519667554436017,
+          "S5": 0.16577324448321104
+        }
+      }
+    }
+  },
+  "psd_plot": "../visuals/emg_psd_channels_s1_s5.png",
+  "note": "PSD is from the provided rectified low-pass envelope, not raw bipolar EMG."
+}

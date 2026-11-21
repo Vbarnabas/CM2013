@@ -1,0 +1,241 @@
+{
+  "dataset": "S1, G1, repetitions 1-10, 10 channels",
+  "question": "Do shared per-repetition shifts make separate repetitions more similar across channels?",
+  "metric": "For each pair, mean per-channel normalized correlation at zero relative lag over actual overlapping time; channels are equally weighted.",
+  "alignment": "Offsets from emg_s1_g1_shared_rep_time_shifts.json; derived by aligning each repetition to Rep 4.",
+  "assessment_pairs": "All repetition pairs excluding Rep 4 (36 pairs), to avoid directly reusing the alignment reference in the assessment.",
+  "summary": {
+    "n_pairs_excluding_reference": 36,
+    "mean_pairwise_similarity_before": 0.1967458452597585,
+    "mean_pairwise_similarity_after": 0.4197099782235749,
+    "mean_change": 0.22296413296381645,
+    "sd_change": 0.20463949785037527,
+    "pairs_improved": 30,
+    "pairs_unchanged": 1,
+    "pairs_lower": 5,
+    "min_max_change": [
+      -0.03404471080484461,
+      0.6991174842274295
+    ]
+  },
+  "pairs": [
+    {
+      "pair": "Rep 1\u2013Rep 2",
+      "before": 0.3466219700940246,
+      "after": 0.31257725928918,
+      "delta": -0.03404471080484461
+    },
+    {
+      "pair": "Rep 1\u2013Rep 3",
+      "before": 0.2953814777793237,
+      "after": 0.4988448085009513,
+      "delta": 0.2034633307216276
+    },
+    {
+      "pair": "Rep 1\u2013Rep 5",
+      "before": -0.2725806097670456,
+      "after": 0.42653687446038385,
+      "delta": 0.6991174842274295
+    },
+    {
+      "pair": "Rep 1\u2013Rep 6",
+      "before": -0.142634335587891,
+      "after": 0.3322176676313864,
+      "delta": 0.47485200321927734
+    },
+    {
+      "pair": "Rep 1\u2013Rep 7",
+      "before": -0.1631473487012261,
+      "after": 0.36572369479265776,
+      "delta": 0.5288710434938839
+    },
+    {
+      "pair": "Rep 1\u2013Rep 8",
+      "before": -0.07572589004113947,
+      "after": 0.4873008651429817,
+      "delta": 0.5630267551841212
+    },
+    {
+      "pair": "Rep 1\u2013Rep 9",
+      "before": -0.2413654201665903,
+      "after": 0.20860169149695512,
+      "delta": 0.4499671116635454
+    },
+    {
+      "pair": "Rep 1\u2013Rep 10",
+      "before": 0.2819999419215099,
+      "after": 0.33100975847293,
+      "delta": 0.049009816551420116
+    },
+    {
+      "pair": "Rep 2\u2013Rep 3",
+      "before": 0.38139577377416345,
+      "after": 0.3833201843753967,
+      "delta": 0.001924410601233273
+    },
+    {
+      "pair": "Rep 2\u2013Rep 5",
+      "before": -0.09305947948349329,
+      "after": 0.39495701112531667,
+      "delta": 0.48801649060880997
+    },
+    {
+      "pair": "Rep 2\u2013Rep 6",
+      "before": 0.054593905915327555,
+      "after": 0.405762406100466,
+      "delta": 0.35116850018513845
+    },
+    {
+      "pair": "Rep 2\u2013Rep 7",
+      "before": 0.08907213445476933,
+      "after": 0.32900541917469733,
+      "delta": 0.239933284719928
+    },
+    {
+      "pair": "Rep 2\u2013Rep 8",
+      "before": 0.18348350965974342,
+      "after": 0.226835564576706,
+      "delta": 0.04335205491696259
+    },
+    {
+      "pair": "Rep 2\u2013Rep 9",
+      "before": -0.06576186407320643,
+      "after": 0.23732676433232439,
+      "delta": 0.3030886284055308
+    },
+    {
+      "pair": "Rep 2\u2013Rep 10",
+      "before": 0.2385526355105913,
+      "after": 0.23566144631248603,
+      "delta": -0.0028911891981052706
+    },
+    {
+      "pair": "Rep 3\u2013Rep 5",
+      "before": 0.013321136340861805,
+      "after": 0.5575941106616993,
+      "delta": 0.5442729743208374
+    },
+    {
+      "pair": "Rep 3\u2013Rep 6",
+      "before": 0.3168759127034474,
+      "after": 0.6367236904209399,
+      "delta": 0.3198477777174925
+    },
+    {
+      "pair": "Rep 3\u2013Rep 7",
+      "before": 0.360843920963474,
+      "after": 0.6376951175689638,
+      "delta": 0.2768511966054898
+    },
+    {
+      "pair": "Rep 3\u2013Rep 8",
+      "before": 0.34005496547004954,
+      "after": 0.3474239840438644,
+      "delta": 0.007369018573814834
+    },
+    {
+      "pair": "Rep 3\u2013Rep 9",
+      "before": 0.11229773311878877,
+      "after": 0.4348043845161727,
+      "delta": 0.32250665139738394
+    },
+    {
+      "pair": "Rep 3\u2013Rep 10",
+      "before": 0.47237041269936864,
+      "after": 0.5022651241482418,
+      "delta": 0.029894711448873124
+    },
+    {
+      "pair": "Rep 5\u2013Rep 6",
+      "before": 0.3438896757883734,
+      "after": 0.561293898252267,
+      "delta": 0.21740422246389368
+    },
+    {
+      "pair": "Rep 5\u2013Rep 7",
+      "before": 0.453392649162803,
+      "after": 0.48079391444686437,
+      "delta": 0.027401265284061394
+    },
+    {
+      "pair": "Rep 5\u2013Rep 8",
+      "before": 0.3683916818912298,
+      "after": 0.3683916818912298,
+      "delta": 0.0
+    },
+    {
+      "pair": "Rep 5\u2013Rep 9",
+      "before": 0.35730758043336897,
+      "after": 0.3478088542591709,
+      "delta": -0.009498726174198058
+    },
+    {
+      "pair": "Rep 5\u2013Rep 10",
+      "before": -0.06609301960348574,
+      "after": 0.3619075316173164,
+      "delta": 0.42800055122080216
+    },
+    {
+      "pair": "Rep 6\u2013Rep 7",
+      "before": 0.5993856574286475,
+      "after": 0.7199952026535584,
+      "delta": 0.12060954522491096
+    },
+    {
+      "pair": "Rep 6\u2013Rep 8",
+      "before": 0.4044484899701238,
+      "after": 0.39153049088694436,
+      "delta": -0.012917999083179421
+    },
+    {
+      "pair": "Rep 6\u2013Rep 9",
+      "before": 0.40273420483806105,
+      "after": 0.44464699502088195,
+      "delta": 0.0419127901828209
+    },
+    {
+      "pair": "Rep 6\u2013Rep 10",
+      "before": 0.1592580746900067,
+      "after": 0.4793216726412416,
+      "delta": 0.3200635979512349
+    },
+    {
+      "pair": "Rep 7\u2013Rep 8",
+      "before": 0.5591315482885437,
+      "after": 0.589737886259192,
+      "delta": 0.030606337970648267
+    },
+    {
+      "pair": "Rep 7\u2013Rep 9",
+      "before": 0.44213466729285233,
+      "after": 0.5582950072254182,
+      "delta": 0.11616033993256591
+    },
+    {
+      "pair": "Rep 7\u2013Rep 10",
+      "before": 0.15192191739244282,
+      "after": 0.47668427253327905,
+      "delta": 0.32476235514083623
+    },
+    {
+      "pair": "Rep 8\u2013Rep 9",
+      "before": 0.3483345276449498,
+      "after": 0.34063264708793384,
+      "delta": -0.007701880557015983
+    },
+    {
+      "pair": "Rep 8\u2013Rep 10",
+      "before": 0.16090490827994575,
+      "after": 0.36500322753782194,
+      "delta": 0.2040983192578762
+    },
+    {
+      "pair": "Rep 9\u2013Rep 10",
+      "before": -0.034882616731407155,
+      "after": 0.3313281065908779,
+      "delta": 0.36621072332228505
+    }
+  ],
+  "interpretation_limit": "Within-G1 repeatability only; this does not test separation from other gestures or classification performance.",
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_s1_g1_shared_shift_repeatability.png"
+}

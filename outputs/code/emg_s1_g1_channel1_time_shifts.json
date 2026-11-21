@@ -1,0 +1,82 @@
+{
+  "subject": "S1",
+  "gesture": "G1",
+  "channel": 1,
+  "method": "Demean smoothed traces, maximize normalized cross-correlation to one reference repetition; +/-0.8 s search and >=1 s overlap.",
+  "reference_repetition": 4,
+  "display_smoothing": "Savitzky-Golay, 7 samples (70 ms), polynomial order 2; raw samples are also shown faintly.",
+  "interpretation": "Exploratory visualization alignment only; not used for model training or scored as preprocessing.",
+  "per_repetition": {
+    "1": {
+      "correlation_lag_samples": -31,
+      "applied_time_offset_seconds": 0.31,
+      "correlation_before": 0.4380788069886284,
+      "correlation_after": 0.5860599101887479,
+      "duration_seconds": 3.05
+    },
+    "2": {
+      "correlation_lag_samples": 23,
+      "applied_time_offset_seconds": -0.23,
+      "correlation_before": 0.3667480805419872,
+      "correlation_after": 0.44525577214339035,
+      "duration_seconds": 3.54
+    },
+    "3": {
+      "correlation_lag_samples": -8,
+      "applied_time_offset_seconds": 0.08,
+      "correlation_before": 0.7046399153385616,
+      "correlation_after": 0.7255532517505222,
+      "duration_seconds": 3.46
+    },
+    "4": {
+      "correlation_lag_samples": 0,
+      "applied_time_offset_seconds": 0.0,
+      "correlation_before": 1.0000000000000002,
+      "correlation_after": 1.0000000000000002,
+      "duration_seconds": 3.71
+    },
+    "5": {
+      "correlation_lag_samples": 65,
+      "applied_time_offset_seconds": -0.65,
+      "correlation_before": 0.1142090507109959,
+      "correlation_after": 0.6324608168004499,
+      "duration_seconds": 4.38
+    },
+    "6": {
+      "correlation_lag_samples": 39,
+      "applied_time_offset_seconds": -0.39,
+      "correlation_before": 0.5766220231565774,
+      "correlation_after": 0.8364797320249725,
+      "duration_seconds": 3.72
+    },
+    "7": {
+      "correlation_lag_samples": 65,
+      "applied_time_offset_seconds": -0.65,
+      "correlation_before": 0.566279106745051,
+      "correlation_after": 0.8888767287653403,
+      "duration_seconds": 4.3
+    },
+    "8": {
+      "correlation_lag_samples": 56,
+      "applied_time_offset_seconds": -0.56,
+      "correlation_before": 0.6006632960247656,
+      "correlation_after": 0.7084782921851365,
+      "duration_seconds": 4.12
+    },
+    "9": {
+      "correlation_lag_samples": 67,
+      "applied_time_offset_seconds": -0.67,
+      "correlation_before": 0.0593961108612029,
+      "correlation_after": 0.5646732797012888,
+      "duration_seconds": 4.35
+    },
+    "10": {
+      "correlation_lag_samples": 3,
+      "applied_time_offset_seconds": -0.03,
+      "correlation_before": 0.7197269024338847,
+      "correlation_after": 0.7326311563987742,
+      "duration_seconds": 3.52
+    }
+  },
+  "figure": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_s1_g1_channel1_time_aligned.png"
+}

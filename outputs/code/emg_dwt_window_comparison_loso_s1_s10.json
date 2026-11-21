@@ -1,0 +1,197 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S10",
+  "calibration": "per-channel RMS from repetitions 1-2; score repetitions 3-10",
+  "validation": "LeaveOneGroupOut by subject; identical subject folds for all feature/window conditions",
+  "sampling_rate_hz": 100,
+  "window_step_ms": 150,
+  "dwt": "db2, level 3, 40 channel-band features: log mean-square energy for A3, D3, D2, D1; symmetric boundary extension",
+  "dwt_caveat": "At 200 ms (20 samples), level 3 exceeds the usual recommended maximum and is boundary-sensitive; interpret that condition cautiously.",
+  "original_features": "50 features per window (MAV, RMS, waveform length, variance, mean frequency per channel); replace MAV with relative channel MAV shares",
+  "classifier": "supplied balanced 200-tree random forest",
+  "window_counts": {
+    "200": {
+      "scoring_windows": 21802,
+      "samples_per_window": 20,
+      "scoring_windows_by_subject": {
+        "S1": 1883,
+        "S2": 2085,
+        "S3": 1909,
+        "S4": 2282,
+        "S5": 2791,
+        "S6": 2442,
+        "S7": 2180,
+        "S8": 1803,
+        "S9": 2226,
+        "S10": 2201
+      }
+    },
+    "500": {
+      "scoring_windows": 19882,
+      "samples_per_window": 50,
+      "scoring_windows_by_subject": {
+        "S1": 1691,
+        "S2": 1893,
+        "S3": 1717,
+        "S4": 2090,
+        "S5": 2599,
+        "S6": 2250,
+        "S7": 1988,
+        "S8": 1611,
+        "S9": 2034,
+        "S10": 2009
+      }
+    },
+    "1000": {
+      "scoring_windows": 16698,
+      "samples_per_window": 100,
+      "scoring_windows_by_subject": {
+        "S1": 1376,
+        "S2": 1571,
+        "S3": 1397,
+        "S4": 1769,
+        "S5": 2281,
+        "S6": 1932,
+        "S7": 1665,
+        "S8": 1291,
+        "S9": 1721,
+        "S10": 1695
+      }
+    }
+  },
+  "results": {
+    "200": {
+      "original_50_relative_MAV": {
+        "pooled_macro_f1": 0.20090823462654497,
+        "mean_subject_macro_f1": 0.19246625780389065,
+        "sd_subject_macro_f1": 0.06325908548278315,
+        "subject_macro_f1_range": [
+          0.08453560780760354,
+          0.31279356139059905
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.31279356139059905,
+          "S10": 0.1915945557220885,
+          "S2": 0.08453560780760354,
+          "S3": 0.18974117157124157,
+          "S4": 0.20491506984569863,
+          "S5": 0.19275542507994825,
+          "S6": 0.15697813330425378,
+          "S7": 0.10618973743514198,
+          "S8": 0.2421103118145804,
+          "S9": 0.24304900406775062
+        }
+      },
+      "db2_level3_40": {
+        "pooled_macro_f1": 0.18644729404743224,
+        "mean_subject_macro_f1": 0.17994950727065442,
+        "sd_subject_macro_f1": 0.06040995152398768,
+        "subject_macro_f1_range": [
+          0.07791622417478032,
+          0.2884775066368883
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.2884775066368883,
+          "S10": 0.1892470119641385,
+          "S2": 0.07791622417478032,
+          "S3": 0.18573181032356237,
+          "S4": 0.20959875625713068,
+          "S5": 0.19142615262411708,
+          "S6": 0.13664721835397667,
+          "S7": 0.08845067674178582,
+          "S8": 0.22879546618410515,
+          "S9": 0.2032042494460593
+        }
+      }
+    },
+    "500": {
+      "original_50_relative_MAV": {
+        "pooled_macro_f1": 0.20633455050369823,
+        "mean_subject_macro_f1": 0.19728225452397935,
+        "sd_subject_macro_f1": 0.0684839464656858,
+        "subject_macro_f1_range": [
+          0.08831847006421172,
+          0.335042034551802
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.335042034551802,
+          "S10": 0.17698833407266304,
+          "S2": 0.08831847006421172,
+          "S3": 0.18853904078733608,
+          "S4": 0.22395098513935038,
+          "S5": 0.2024890268105816,
+          "S6": 0.15685842874938574,
+          "S7": 0.10690767372099079,
+          "S8": 0.2540969469026116,
+          "S9": 0.23963160444086054
+        }
+      },
+      "db2_level3_40": {
+        "pooled_macro_f1": 0.18357611108203006,
+        "mean_subject_macro_f1": 0.17869437748208095,
+        "sd_subject_macro_f1": 0.06809523754260371,
+        "subject_macro_f1_range": [
+          0.06187139029079473,
+          0.3025727407776923
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.3025727407776923,
+          "S10": 0.19615460702402432,
+          "S2": 0.06187139029079473,
+          "S3": 0.17480014879433292,
+          "S4": 0.21228234089386766,
+          "S5": 0.17498518425827378,
+          "S6": 0.1353189146833684,
+          "S7": 0.07991021391875387,
+          "S8": 0.23059654199872603,
+          "S9": 0.21845169218097535
+        }
+      }
+    },
+    "1000": {
+      "original_50_relative_MAV": {
+        "pooled_macro_f1": 0.21121029657039533,
+        "mean_subject_macro_f1": 0.2002425126908935,
+        "sd_subject_macro_f1": 0.08053705982224772,
+        "subject_macro_f1_range": [
+          0.08569647553502685,
+          0.3760871793529423
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.3760871793529423,
+          "S10": 0.18644245898667863,
+          "S2": 0.08569647553502685,
+          "S3": 0.20181931869149902,
+          "S4": 0.19775083341297184,
+          "S5": 0.24378844628491003,
+          "S6": 0.14634559483645587,
+          "S7": 0.0873712450492239,
+          "S8": 0.24702108966576644,
+          "S9": 0.23010248509346007
+        }
+      },
+      "db2_level3_40": {
+        "pooled_macro_f1": 0.19855778938964527,
+        "mean_subject_macro_f1": 0.19292467649059034,
+        "sd_subject_macro_f1": 0.07909276820831142,
+        "subject_macro_f1_range": [
+          0.06670287559142134,
+          0.34956473067830496
+        ],
+        "per_subject_macro_f1": {
+          "S1": 0.34956473067830496,
+          "S10": 0.20284565839173152,
+          "S2": 0.06670287559142134,
+          "S3": 0.17789202633719634,
+          "S4": 0.19409380773630705,
+          "S5": 0.20138999152620263,
+          "S6": 0.1390864436011389,
+          "S7": 0.08766328814535611,
+          "S8": 0.2565823296493322,
+          "S9": 0.25342561324891216
+        }
+      }
+    }
+  },
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_dwt_window_comparison_loso_s1_s10.png",
+  "caution": "Ten development subjects; exploratory comparison."
+}

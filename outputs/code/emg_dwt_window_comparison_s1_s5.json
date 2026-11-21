@@ -1,0 +1,457 @@
+{
+  "dataset": "Ninapro DB1 E1, subjects S1-S5",
+  "sampling_rate_hz": 100,
+  "window_step_ms": 150,
+  "window_counts": {
+    "200": {
+      "windows": 13875,
+      "samples_per_window": 20,
+      "dwt_band_feature_count": 40,
+      "original_feature_count": 50
+    },
+    "500": {
+      "windows": 12675,
+      "samples_per_window": 50,
+      "dwt_band_feature_count": 40,
+      "original_feature_count": 50
+    },
+    "1000": {
+      "windows": 10677,
+      "samples_per_window": 100,
+      "dwt_band_feature_count": 40,
+      "original_feature_count": 50
+    }
+  },
+  "dwt": {
+    "wavelet": "Daubechies db2",
+    "levels": 3,
+    "extension": "symmetric extension at each window boundary",
+    "features": "per channel, log mean-square coefficient for A3, D3, D2, D1 (40 features total)",
+    "caveat": "For 20 samples, db2's recommended maximum level is 2; level 3 is computed as requested but is boundary-dominated. 50 and 100 samples support 3 levels under the usual maximum-level criterion.",
+    "implementation_note": "PyWavelets was not installed in the local Python environment, so this run used the standard db2 analysis filter coefficients in an explicit symmetric-extension DWT implementation; confirm against PyWavelets before treating small score differences as definitive."
+  },
+  "original_features": "the same supplied 50 features at each window size: MAV, RMS, waveform length, variance, mean-frequency per channel",
+  "classifier": "supplied balanced Random Forest, 200 trees, seed 0",
+  "validation": {
+    "within_subject": "GroupKFold by repetition, separately within each subject",
+    "new_subject": "LeaveOneGroupOut by subject",
+    "scaling": "the supplied classifier pipeline fits scaling within each training fold"
+  },
+  "results": {
+    "200": {
+      "original": {
+        "within_subject": {
+          "pooled_macro_f1": 0.7829494221376231,
+          "mean_subject_macro_f1": 0.7881876073407602,
+          "sd_subject_macro_f1": 0.049138814842535856,
+          "subject_macro_f1_range": [
+            0.7419057176622953,
+            0.882578541956384
+          ],
+          "mean_subject_kappa": 0.7700567869980043,
+          "sd_subject_kappa": 0.05444174129426318,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.7810701501404193,
+              "cohens_kappa": 0.7672111661144941
+            },
+            "S2": {
+              "macro_f1": 0.7757739060613176,
+              "cohens_kappa": 0.7597289162304651
+            },
+            "S3": {
+              "macro_f1": 0.882578541956384,
+              "cohens_kappa": 0.8725579923587785
+            },
+            "S4": {
+              "macro_f1": 0.7419057176622953,
+              "cohens_kappa": 0.715181755278346
+            },
+            "S5": {
+              "macro_f1": 0.7596097208833849,
+              "cohens_kappa": 0.735604105007938
+            }
+          }
+        },
+        "new_subject": {
+          "pooled_macro_f1": 0.1905931964207798,
+          "mean_subject_macro_f1": 0.15787110100622262,
+          "sd_subject_macro_f1": 0.038530865264012316,
+          "subject_macro_f1_range": [
+            0.09314783672796695,
+            0.20941083363917598
+          ],
+          "mean_subject_kappa": 0.119490365775304,
+          "sd_subject_kappa": 0.032269511298967615,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.20941083363917598,
+              "cohens_kappa": 0.17212885082207052
+            },
+            "S2": {
+              "macro_f1": 0.09314783672796695,
+              "cohens_kappa": 0.08812661254739051
+            },
+            "S3": {
+              "macro_f1": 0.1788972705350328,
+              "cohens_kappa": 0.1188548205880331
+            },
+            "S4": {
+              "macro_f1": 0.16118993474648882,
+              "cohens_kappa": 0.13405771424350055
+            },
+            "S5": {
+              "macro_f1": 0.14670962938244855,
+              "cohens_kappa": 0.08428383067552536
+            }
+          }
+        }
+      },
+      "db2_level3": {
+        "within_subject": {
+          "pooled_macro_f1": 0.7604426150437632,
+          "mean_subject_macro_f1": 0.7645852347758284,
+          "sd_subject_macro_f1": 0.044482184822114024,
+          "subject_macro_f1_range": [
+            0.7205004251389459,
+            0.8496256954286275
+          ],
+          "mean_subject_kappa": 0.7450826969324705,
+          "sd_subject_kappa": 0.05033522111977591,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.7574489404084107,
+              "cohens_kappa": 0.7430869346339846
+            },
+            "S2": {
+              "macro_f1": 0.7545738281418465,
+              "cohens_kappa": 0.7356891851639589
+            },
+            "S3": {
+              "macro_f1": 0.8496256954286275,
+              "cohens_kappa": 0.8393250769388292
+            },
+            "S4": {
+              "macro_f1": 0.7205004251389459,
+              "cohens_kappa": 0.6922104783153917
+            },
+            "S5": {
+              "macro_f1": 0.7407772847613115,
+              "cohens_kappa": 0.7151018096101887
+            }
+          }
+        },
+        "new_subject": {
+          "pooled_macro_f1": 0.19048466174989806,
+          "mean_subject_macro_f1": 0.15785244533282833,
+          "sd_subject_macro_f1": 0.04028618836500611,
+          "subject_macro_f1_range": [
+            0.08925466148177734,
+            0.20626025161812447
+          ],
+          "mean_subject_kappa": 0.11971350451327267,
+          "sd_subject_kappa": 0.033365795852332555,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.20626025161812447,
+              "cohens_kappa": 0.17588999170187514
+            },
+            "S2": {
+              "macro_f1": 0.08925466148177734,
+              "cohens_kappa": 0.0772110637216955
+            },
+            "S3": {
+              "macro_f1": 0.18849027693988393,
+              "cohens_kappa": 0.13013197891415584
+            },
+            "S4": {
+              "macro_f1": 0.14660117836585665,
+              "cohens_kappa": 0.11780028635651396
+            },
+            "S5": {
+              "macro_f1": 0.15865585825849926,
+              "cohens_kappa": 0.09753420187212292
+            }
+          }
+        }
+      }
+    },
+    "500": {
+      "original": {
+        "within_subject": {
+          "pooled_macro_f1": 0.8228910866834851,
+          "mean_subject_macro_f1": 0.8266907878754781,
+          "sd_subject_macro_f1": 0.03619055868941654,
+          "subject_macro_f1_range": [
+            0.7875697812917283,
+            0.8946764470346406
+          ],
+          "mean_subject_kappa": 0.8119494633262565,
+          "sd_subject_kappa": 0.039975292462887654,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.8120297483063141,
+              "cohens_kappa": 0.802219513762826
+            },
+            "S2": {
+              "macro_f1": 0.8259317840401296,
+              "cohens_kappa": 0.8126577045388291
+            },
+            "S3": {
+              "macro_f1": 0.8946764470346406,
+              "cohens_kappa": 0.8851573220020863
+            },
+            "S4": {
+              "macro_f1": 0.7875697812917283,
+              "cohens_kappa": 0.7644352177368101
+            },
+            "S5": {
+              "macro_f1": 0.8132461787045783,
+              "cohens_kappa": 0.7952775585907312
+            }
+          }
+        },
+        "new_subject": {
+          "pooled_macro_f1": 0.20342865421832682,
+          "mean_subject_macro_f1": 0.16805330362758641,
+          "sd_subject_macro_f1": 0.04221731206414562,
+          "subject_macro_f1_range": [
+            0.09546755172573956,
+            0.22439817396115022
+          ],
+          "mean_subject_kappa": 0.13256937868927018,
+          "sd_subject_kappa": 0.03551978857416551,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.22439817396115022,
+              "cohens_kappa": 0.1943761803851679
+            },
+            "S2": {
+              "macro_f1": 0.09546755172573956,
+              "cohens_kappa": 0.08599732304052776
+            },
+            "S3": {
+              "macro_f1": 0.17502572643250836,
+              "cohens_kappa": 0.1210063019229276
+            },
+            "S4": {
+              "macro_f1": 0.15896702729974535,
+              "cohens_kappa": 0.1212785327695648
+            },
+            "S5": {
+              "macro_f1": 0.18640803871878864,
+              "cohens_kappa": 0.14018855532816288
+            }
+          }
+        }
+      },
+      "db2_level3": {
+        "within_subject": {
+          "pooled_macro_f1": 0.7996803063469238,
+          "mean_subject_macro_f1": 0.8037967104971427,
+          "sd_subject_macro_f1": 0.03885342456068814,
+          "subject_macro_f1_range": [
+            0.7730727331636174,
+            0.8791693779717868
+          ],
+          "mean_subject_kappa": 0.7873878818328733,
+          "sd_subject_kappa": 0.042962911297585414,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.7845283241259554,
+              "cohens_kappa": 0.772205640105948
+            },
+            "S2": {
+              "macro_f1": 0.8018208152815597,
+              "cohens_kappa": 0.7871276584820215
+            },
+            "S3": {
+              "macro_f1": 0.8791693779717868,
+              "cohens_kappa": 0.8694685922602355
+            },
+            "S4": {
+              "macro_f1": 0.7730727331636174,
+              "cohens_kappa": 0.7495455048054267
+            },
+            "S5": {
+              "macro_f1": 0.7803923019427946,
+              "cohens_kappa": 0.7585920135107349
+            }
+          }
+        },
+        "new_subject": {
+          "pooled_macro_f1": 0.19549272162664558,
+          "mean_subject_macro_f1": 0.15768309177033432,
+          "sd_subject_macro_f1": 0.032203918003039726,
+          "subject_macro_f1_range": [
+            0.10327315505410882,
+            0.19591596342005366
+          ],
+          "mean_subject_kappa": 0.12244202254302794,
+          "sd_subject_kappa": 0.024474788074792368,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.19591596342005366,
+              "cohens_kappa": 0.166946522621908
+            },
+            "S2": {
+              "macro_f1": 0.10327315505410882,
+              "cohens_kappa": 0.09363858444787254
+            },
+            "S3": {
+              "macro_f1": 0.16560035877811938,
+              "cohens_kappa": 0.11103618660750858
+            },
+            "S4": {
+              "macro_f1": 0.14355822790302922,
+              "cohens_kappa": 0.1155262806213947
+            },
+            "S5": {
+              "macro_f1": 0.18006775369636063,
+              "cohens_kappa": 0.12506253841645587
+            }
+          }
+        }
+      }
+    },
+    "1000": {
+      "original": {
+        "within_subject": {
+          "pooled_macro_f1": 0.8493048591594867,
+          "mean_subject_macro_f1": 0.8498291516617092,
+          "sd_subject_macro_f1": 0.023999163262317682,
+          "subject_macro_f1_range": [
+            0.8240916672979802,
+            0.8937393436344583
+          ],
+          "mean_subject_kappa": 0.8389359968604596,
+          "sd_subject_kappa": 0.02620666987162628,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.8240916672979802,
+              "cohens_kappa": 0.820637739854851
+            },
+            "S2": {
+              "macro_f1": 0.846689765022329,
+              "cohens_kappa": 0.8361576334383949
+            },
+            "S3": {
+              "macro_f1": 0.8937393436344583,
+              "cohens_kappa": 0.8879563095278447
+            },
+            "S4": {
+              "macro_f1": 0.8331905394164272,
+              "cohens_kappa": 0.8127578778849857
+            },
+            "S5": {
+              "macro_f1": 0.8514344429373518,
+              "cohens_kappa": 0.8371704235962218
+            }
+          }
+        },
+        "new_subject": {
+          "pooled_macro_f1": 0.2213618533309606,
+          "mean_subject_macro_f1": 0.18261663611589501,
+          "sd_subject_macro_f1": 0.044454674224374005,
+          "subject_macro_f1_range": [
+            0.11343374365697205,
+            0.24660707834656323
+          ],
+          "mean_subject_kappa": 0.1569491263561473,
+          "sd_subject_kappa": 0.0384645354956166,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.24660707834656323,
+              "cohens_kappa": 0.22213012291533774
+            },
+            "S2": {
+              "macro_f1": 0.11343374365697205,
+              "cohens_kappa": 0.11922367714422832
+            },
+            "S3": {
+              "macro_f1": 0.1764213364021029,
+              "cohens_kappa": 0.12693278408442954
+            },
+            "S4": {
+              "macro_f1": 0.16713483124893305,
+              "cohens_kappa": 0.13796168001245435
+            },
+            "S5": {
+              "macro_f1": 0.20948619092490386,
+              "cohens_kappa": 0.17849736762428658
+            }
+          }
+        }
+      },
+      "db2_level3": {
+        "within_subject": {
+          "pooled_macro_f1": 0.8381117807369747,
+          "mean_subject_macro_f1": 0.8394797543189865,
+          "sd_subject_macro_f1": 0.024887319753460927,
+          "subject_macro_f1_range": [
+            0.8188207033758558,
+            0.8876863224165527
+          ],
+          "mean_subject_kappa": 0.8279635496691595,
+          "sd_subject_kappa": 0.027736674824866105,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.8188207033758558,
+              "cohens_kappa": 0.8129322587189465
+            },
+            "S2": {
+              "macro_f1": 0.8355562102095334,
+              "cohens_kappa": 0.825747537871297
+            },
+            "S3": {
+              "macro_f1": 0.8876863224165527,
+              "cohens_kappa": 0.8811096148780955
+            },
+            "S4": {
+              "macro_f1": 0.8225793702420076,
+              "cohens_kappa": 0.8014438587745316
+            },
+            "S5": {
+              "macro_f1": 0.8327561653509835,
+              "cohens_kappa": 0.8185844781029276
+            }
+          }
+        },
+        "new_subject": {
+          "pooled_macro_f1": 0.2001903813235856,
+          "mean_subject_macro_f1": 0.16831240931310604,
+          "sd_subject_macro_f1": 0.05019188053291016,
+          "subject_macro_f1_range": [
+            0.09390248669718704,
+            0.24291327368018548
+          ],
+          "mean_subject_kappa": 0.13188370945093808,
+          "sd_subject_kappa": 0.04636907636508342,
+          "per_subject": {
+            "S1": {
+              "macro_f1": 0.24291327368018548,
+              "cohens_kappa": 0.21825228682303555
+            },
+            "S2": {
+              "macro_f1": 0.09390248669718704,
+              "cohens_kappa": 0.09312587820007534
+            },
+            "S3": {
+              "macro_f1": 0.1733148190223993,
+              "cohens_kappa": 0.12762454245328148
+            },
+            "S4": {
+              "macro_f1": 0.1387389912245841,
+              "cohens_kappa": 0.08982489552527584
+            },
+            "S5": {
+              "macro_f1": 0.19269247594117425,
+              "cohens_kappa": 0.1305909442530222
+            }
+          }
+        }
+      }
+    }
+  },
+  "plot": "../visuals/emg_dwt_window_comparison_s1_s5.png"
+}

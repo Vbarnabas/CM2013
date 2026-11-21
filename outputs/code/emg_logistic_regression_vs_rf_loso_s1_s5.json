@@ -1,0 +1,141 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S5",
+  "features": "same 50 features: calibrated per-channel RMS and relative MAV; repetitions 1-2 calibration, 3-10 scored",
+  "validation": "LeaveOneGroupOut by subject; same folds for both classifiers; no subject overlap",
+  "class_weights": "balanced for both models, matching supplied baseline setting",
+  "logistic_regression": "StandardScaler fit inside each training fold, then multinomial LogisticRegression (lbfgs, max_iter=3000, class_weight=balanced)",
+  "results": {
+    "random_forest": {
+      "pooled_macro_f1": 0.1811440396559528,
+      "mean_subject_macro_f1": 0.17265320146641533,
+      "sd_subject_macro_f1": 0.05123817091014502,
+      "subject_macro_f1_range": [
+        0.11826242560649464,
+        0.2585787551285967
+      ],
+      "mean_subject_kappa": 0.10648715781061105,
+      "per_subject": {
+        "S1": {
+          "macro_f1": 0.2585787551285967,
+          "cohens_kappa": 0.20464637383878392
+        },
+        "S2": {
+          "macro_f1": 0.11826242560649464,
+          "cohens_kappa": 0.03639526793669856
+        },
+        "S3": {
+          "macro_f1": 0.15202423670250936,
+          "cohens_kappa": 0.09258014665525305
+        },
+        "S4": {
+          "macro_f1": 0.20111320512938968,
+          "cohens_kappa": 0.13510198515256133
+        },
+        "S5": {
+          "macro_f1": 0.13328738476508636,
+          "cohens_kappa": 0.06371201546975835
+        }
+      },
+      "folds": [
+        {
+          "held_out_subject": "S1",
+          "n_test_windows": 1883,
+          "macro_f1": 0.2585787551285967,
+          "cohens_kappa": 0.20464637383878392
+        },
+        {
+          "held_out_subject": "S2",
+          "n_test_windows": 2085,
+          "macro_f1": 0.11826242560649464,
+          "cohens_kappa": 0.03639526793669856
+        },
+        {
+          "held_out_subject": "S3",
+          "n_test_windows": 1909,
+          "macro_f1": 0.15202423670250936,
+          "cohens_kappa": 0.09258014665525305
+        },
+        {
+          "held_out_subject": "S4",
+          "n_test_windows": 2282,
+          "macro_f1": 0.20111320512938968,
+          "cohens_kappa": 0.13510198515256133
+        },
+        {
+          "held_out_subject": "S5",
+          "n_test_windows": 2791,
+          "macro_f1": 0.13328738476508636,
+          "cohens_kappa": 0.06371201546975835
+        }
+      ],
+      "convergence_warnings": []
+    },
+    "logistic_regression": {
+      "pooled_macro_f1": 0.18478372412698055,
+      "mean_subject_macro_f1": 0.16357776796841356,
+      "sd_subject_macro_f1": 0.061492013993914324,
+      "subject_macro_f1_range": [
+        0.05524060454917637,
+        0.23236119367622965
+      ],
+      "mean_subject_kappa": 0.11269133366927528,
+      "per_subject": {
+        "S1": {
+          "macro_f1": 0.16312595201660815,
+          "cohens_kappa": 0.12047864343404224
+        },
+        "S2": {
+          "macro_f1": 0.05524060454917637,
+          "cohens_kappa": -0.014354528709057401
+        },
+        "S3": {
+          "macro_f1": 0.23236119367622965,
+          "cohens_kappa": 0.20440658263124234
+        },
+        "S4": {
+          "macro_f1": 0.2121970784449729,
+          "cohens_kappa": 0.1582718871168226
+        },
+        "S5": {
+          "macro_f1": 0.15496401115508068,
+          "cohens_kappa": 0.09465408387332663
+        }
+      },
+      "folds": [
+        {
+          "held_out_subject": "S1",
+          "n_test_windows": 1883,
+          "macro_f1": 0.16312595201660815,
+          "cohens_kappa": 0.12047864343404224
+        },
+        {
+          "held_out_subject": "S2",
+          "n_test_windows": 2085,
+          "macro_f1": 0.05524060454917637,
+          "cohens_kappa": -0.014354528709057401
+        },
+        {
+          "held_out_subject": "S3",
+          "n_test_windows": 1909,
+          "macro_f1": 0.23236119367622965,
+          "cohens_kappa": 0.20440658263124234
+        },
+        {
+          "held_out_subject": "S4",
+          "n_test_windows": 2282,
+          "macro_f1": 0.2121970784449729,
+          "cohens_kappa": 0.1582718871168226
+        },
+        {
+          "held_out_subject": "S5",
+          "n_test_windows": 2791,
+          "macro_f1": 0.15496401115508068,
+          "cohens_kappa": 0.09465408387332663
+        }
+      ],
+      "convergence_warnings": []
+    }
+  },
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_logistic_regression_vs_rf_loso_s1_s5.png",
+  "caution": "Five subjects only; exploratory comparison, not a definitive model choice."
+}

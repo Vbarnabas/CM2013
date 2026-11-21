@@ -1,0 +1,381 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S10",
+  "scoring_windows": 21802,
+  "features": "50 features; calibrated per-channel RMS plus relative MAV",
+  "classifier": "supplied 200-tree random forest, seed 0, balanced class weights",
+  "feature_selection": {
+    "none": "all features",
+    "variance": "remove zero-variance features",
+    "anova": "SelectKBest, k=20",
+    "mutual_info": "SelectKBest, k=20",
+    "tree": "SelectFromModel random forest, median importance threshold",
+    "lasso": "L1 LinearSVC, C=1.0"
+  },
+  "validation": {
+    "mode": "new-subject only; 5-fold GroupKFold by subject on S1-S10 (two subjects held out per fold)",
+    "calibration": "repetitions 1-2 only; scores/train use repetitions 3-10",
+    "leakage_control": "selector is fitted by the project evaluator on each training fold only"
+  },
+  "summary": {
+    "none": {
+      "pooled_macro_f1": 0.18946790140644224,
+      "mean_subject_macro_f1": 0.18031888181000283,
+      "sd_subject_macro_f1": 0.0641095807870915,
+      "min_subject_macro_f1": 0.06912969050758078,
+      "max_subject_macro_f1": 0.2889856712470752,
+      "per_subject_macro_f1": {
+        "S1": 0.2889856712470752,
+        "S2": 0.06912969050758078,
+        "S3": 0.20628686282355138,
+        "S4": 0.19095658348302977,
+        "S5": 0.19316361468219323,
+        "S6": 0.15324331335808838,
+        "S7": 0.0789898640080335,
+        "S8": 0.23803127541692562,
+        "S9": 0.2183031500113729,
+        "S10": 0.1660987925621776
+      }
+    },
+    "variance": {
+      "pooled_macro_f1": 0.18946790140644224,
+      "mean_subject_macro_f1": 0.18031888181000283,
+      "sd_subject_macro_f1": 0.0641095807870915,
+      "min_subject_macro_f1": 0.06912969050758078,
+      "max_subject_macro_f1": 0.2889856712470752,
+      "per_subject_macro_f1": {
+        "S1": 0.2889856712470752,
+        "S2": 0.06912969050758078,
+        "S3": 0.20628686282355138,
+        "S4": 0.19095658348302977,
+        "S5": 0.19316361468219323,
+        "S6": 0.15324331335808838,
+        "S7": 0.0789898640080335,
+        "S8": 0.23803127541692562,
+        "S9": 0.2183031500113729,
+        "S10": 0.1660987925621776
+      },
+      "delta_mean_subject_macro_f1_vs_none": 0.0
+    },
+    "anova": {
+      "pooled_macro_f1": 0.17307877638385827,
+      "mean_subject_macro_f1": 0.16454746073331505,
+      "sd_subject_macro_f1": 0.04134208719797236,
+      "min_subject_macro_f1": 0.1027179537575657,
+      "max_subject_macro_f1": 0.24168437426134015,
+      "per_subject_macro_f1": {
+        "S1": 0.24168437426134015,
+        "S2": 0.1027179537575657,
+        "S3": 0.19277409363414297,
+        "S4": 0.15730912445025572,
+        "S5": 0.20459390869709293,
+        "S6": 0.13528012882822119,
+        "S7": 0.11222532061783963,
+        "S8": 0.18743152080883896,
+        "S9": 0.1729402141778207,
+        "S10": 0.13851796810003264
+      },
+      "delta_mean_subject_macro_f1_vs_none": -0.015771421076687775
+    },
+    "mutual_info": {
+      "pooled_macro_f1": 0.17774143874516057,
+      "mean_subject_macro_f1": 0.17219105662292344,
+      "sd_subject_macro_f1": 0.051774606777005024,
+      "min_subject_macro_f1": 0.07502597050614107,
+      "max_subject_macro_f1": 0.2611649391492295,
+      "per_subject_macro_f1": {
+        "S1": 0.2611649391492295,
+        "S2": 0.10377814273009463,
+        "S3": 0.21384620089133008,
+        "S4": 0.1939204320747044,
+        "S5": 0.1923453857118191,
+        "S6": 0.14217743517263123,
+        "S7": 0.07502597050614107,
+        "S8": 0.20447842506041766,
+        "S9": 0.17678364022678686,
+        "S10": 0.15838999470608014
+      },
+      "delta_mean_subject_macro_f1_vs_none": -0.008127825187079385
+    },
+    "tree": {
+      "pooled_macro_f1": 0.18041066302022143,
+      "mean_subject_macro_f1": 0.1754488914637554,
+      "sd_subject_macro_f1": 0.06338632559318506,
+      "min_subject_macro_f1": 0.08412117225572542,
+      "max_subject_macro_f1": 0.31805377150146824,
+      "per_subject_macro_f1": {
+        "S1": 0.31805377150146824,
+        "S2": 0.08412117225572542,
+        "S3": 0.20185508776074043,
+        "S4": 0.16989884005918196,
+        "S5": 0.16938484895595676,
+        "S6": 0.13838061442109129,
+        "S7": 0.09548084183875132,
+        "S8": 0.21927788845463647,
+        "S9": 0.20161319669336164,
+        "S10": 0.15642265269664066
+      },
+      "delta_mean_subject_macro_f1_vs_none": -0.004869990346247438
+    },
+    "lasso": {
+      "pooled_macro_f1": 0.18946790140644224,
+      "mean_subject_macro_f1": 0.18031888181000283,
+      "sd_subject_macro_f1": 0.0641095807870915,
+      "min_subject_macro_f1": 0.06912969050758078,
+      "max_subject_macro_f1": 0.2889856712470752,
+      "per_subject_macro_f1": {
+        "S1": 0.2889856712470752,
+        "S2": 0.06912969050758078,
+        "S3": 0.20628686282355138,
+        "S4": 0.19095658348302977,
+        "S5": 0.19316361468219323,
+        "S6": 0.15324331335808838,
+        "S7": 0.0789898640080335,
+        "S8": 0.23803127541692562,
+        "S9": 0.2183031500113729,
+        "S10": 0.1660987925621776
+      },
+      "delta_mean_subject_macro_f1_vs_none": 0.0
+    }
+  },
+  "details": {
+    "none": {
+      "cfg": {
+        "normalisation": "rms",
+        "mav_feature": "relative",
+        "seed": 0,
+        "select": "none",
+        "imbalance": "balanced"
+      },
+      "new_subject": {
+        "pooled_macro_f1": 0.18946790140644224,
+        "mean_subject_macro_f1": 0.18031888181000283,
+        "sd_subject_macro_f1": 0.0641095807870915,
+        "min_subject_macro_f1": 0.06912969050758078,
+        "max_subject_macro_f1": 0.2889856712470752,
+        "per_subject_macro_f1": {
+          "S1": 0.2889856712470752,
+          "S2": 0.06912969050758078,
+          "S3": 0.20628686282355138,
+          "S4": 0.19095658348302977,
+          "S5": 0.19316361468219323,
+          "S6": 0.15324331335808838,
+          "S7": 0.0789898640080335,
+          "S8": 0.23803127541692562,
+          "S9": 0.2183031500113729,
+          "S10": 0.1660987925621776
+        }
+      },
+      "selected_feature_count_per_fold": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "selector_notes": []
+    },
+    "variance": {
+      "cfg": {
+        "normalisation": "rms",
+        "mav_feature": "relative",
+        "seed": 0,
+        "select": "variance",
+        "imbalance": "balanced"
+      },
+      "new_subject": {
+        "pooled_macro_f1": 0.18946790140644224,
+        "mean_subject_macro_f1": 0.18031888181000283,
+        "sd_subject_macro_f1": 0.0641095807870915,
+        "min_subject_macro_f1": 0.06912969050758078,
+        "max_subject_macro_f1": 0.2889856712470752,
+        "per_subject_macro_f1": {
+          "S1": 0.2889856712470752,
+          "S2": 0.06912969050758078,
+          "S3": 0.20628686282355138,
+          "S4": 0.19095658348302977,
+          "S5": 0.19316361468219323,
+          "S6": 0.15324331335808838,
+          "S7": 0.0789898640080335,
+          "S8": 0.23803127541692562,
+          "S9": 0.2183031500113729,
+          "S10": 0.1660987925621776
+        },
+        "delta_mean_subject_macro_f1_vs_none": 0.0
+      },
+      "selected_feature_count_per_fold": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "selector_notes": []
+    },
+    "anova": {
+      "cfg": {
+        "normalisation": "rms",
+        "mav_feature": "relative",
+        "seed": 0,
+        "select": "anova",
+        "imbalance": "balanced",
+        "select_k": 20
+      },
+      "new_subject": {
+        "pooled_macro_f1": 0.17307877638385827,
+        "mean_subject_macro_f1": 0.16454746073331505,
+        "sd_subject_macro_f1": 0.04134208719797236,
+        "min_subject_macro_f1": 0.1027179537575657,
+        "max_subject_macro_f1": 0.24168437426134015,
+        "per_subject_macro_f1": {
+          "S1": 0.24168437426134015,
+          "S2": 0.1027179537575657,
+          "S3": 0.19277409363414297,
+          "S4": 0.15730912445025572,
+          "S5": 0.20459390869709293,
+          "S6": 0.13528012882822119,
+          "S7": 0.11222532061783963,
+          "S8": 0.18743152080883896,
+          "S9": 0.1729402141778207,
+          "S10": 0.13851796810003264
+        },
+        "delta_mean_subject_macro_f1_vs_none": -0.015771421076687775
+      },
+      "selected_feature_count_per_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "selector_notes": [
+        "select='anova': keeping 20 of 50 features (30 dropped per training fold)."
+      ]
+    },
+    "mutual_info": {
+      "cfg": {
+        "normalisation": "rms",
+        "mav_feature": "relative",
+        "seed": 0,
+        "select": "mutual_info",
+        "imbalance": "balanced",
+        "select_k": 20
+      },
+      "new_subject": {
+        "pooled_macro_f1": 0.17774143874516057,
+        "mean_subject_macro_f1": 0.17219105662292344,
+        "sd_subject_macro_f1": 0.051774606777005024,
+        "min_subject_macro_f1": 0.07502597050614107,
+        "max_subject_macro_f1": 0.2611649391492295,
+        "per_subject_macro_f1": {
+          "S1": 0.2611649391492295,
+          "S2": 0.10377814273009463,
+          "S3": 0.21384620089133008,
+          "S4": 0.1939204320747044,
+          "S5": 0.1923453857118191,
+          "S6": 0.14217743517263123,
+          "S7": 0.07502597050614107,
+          "S8": 0.20447842506041766,
+          "S9": 0.17678364022678686,
+          "S10": 0.15838999470608014
+        },
+        "delta_mean_subject_macro_f1_vs_none": -0.008127825187079385
+      },
+      "selected_feature_count_per_fold": [
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "selector_notes": [
+        "select='anova': keeping 20 of 50 features (30 dropped per training fold).",
+        "select='mutual_info': keeping 20 of 50 features (30 dropped per training fold)."
+      ]
+    },
+    "tree": {
+      "cfg": {
+        "normalisation": "rms",
+        "mav_feature": "relative",
+        "seed": 0,
+        "select": "tree",
+        "imbalance": "balanced"
+      },
+      "new_subject": {
+        "pooled_macro_f1": 0.18041066302022143,
+        "mean_subject_macro_f1": 0.1754488914637554,
+        "sd_subject_macro_f1": 0.06338632559318506,
+        "min_subject_macro_f1": 0.08412117225572542,
+        "max_subject_macro_f1": 0.31805377150146824,
+        "per_subject_macro_f1": {
+          "S1": 0.31805377150146824,
+          "S2": 0.08412117225572542,
+          "S3": 0.20185508776074043,
+          "S4": 0.16989884005918196,
+          "S5": 0.16938484895595676,
+          "S6": 0.13838061442109129,
+          "S7": 0.09548084183875132,
+          "S8": 0.21927788845463647,
+          "S9": 0.20161319669336164,
+          "S10": 0.15642265269664066
+        },
+        "delta_mean_subject_macro_f1_vs_none": -0.004869990346247438
+      },
+      "selected_feature_count_per_fold": [
+        25,
+        25,
+        25,
+        25,
+        25
+      ],
+      "selector_notes": [
+        "select='anova': keeping 20 of 50 features (30 dropped per training fold).",
+        "select='mutual_info': keeping 20 of 50 features (30 dropped per training fold).",
+        "select='tree': kept 25 of 50 features above the importance threshold (a forest SPLITS credit between correlated features, so near-duplicates tend to survive together \u2014 contrast select='lasso')."
+      ]
+    },
+    "lasso": {
+      "cfg": {
+        "normalisation": "rms",
+        "mav_feature": "relative",
+        "seed": 0,
+        "select": "lasso",
+        "imbalance": "balanced",
+        "select_C": 1.0
+      },
+      "new_subject": {
+        "pooled_macro_f1": 0.18946790140644224,
+        "mean_subject_macro_f1": 0.18031888181000283,
+        "sd_subject_macro_f1": 0.0641095807870915,
+        "min_subject_macro_f1": 0.06912969050758078,
+        "max_subject_macro_f1": 0.2889856712470752,
+        "per_subject_macro_f1": {
+          "S1": 0.2889856712470752,
+          "S2": 0.06912969050758078,
+          "S3": 0.20628686282355138,
+          "S4": 0.19095658348302977,
+          "S5": 0.19316361468219323,
+          "S6": 0.15324331335808838,
+          "S7": 0.0789898640080335,
+          "S8": 0.23803127541692562,
+          "S9": 0.2183031500113729,
+          "S10": 0.1660987925621776
+        },
+        "delta_mean_subject_macro_f1_vs_none": 0.0
+      },
+      "selected_feature_count_per_fold": [
+        50,
+        50,
+        50,
+        50,
+        50
+      ],
+      "selector_notes": [
+        "select='anova': keeping 20 of 50 features (30 dropped per training fold).",
+        "select='mutual_info': keeping 20 of 50 features (30 dropped per training fold).",
+        "select='tree': kept 25 of 50 features above the importance threshold (a forest SPLITS credit between correlated features, so near-duplicates tend to survive together \u2014 contrast select='lasso').",
+        "select='lasso' (C=1.0): L1 kept 50 of 50 features with a non-zero coefficient (0 zeroed per training fold). Re-fit on another fold the surviving set may differ \u2014 L1 picks ONE of each correlated pair, so check the stability before calling this 'the' feature set."
+      ]
+    }
+  },
+  "caution": "Quick exploratory screen on ten development subjects. Uses fixed 5-fold subject GroupKFold rather than the notebook's 10-fold LOSO, so do not compare score levels directly with earlier results. Selector hyperparameters use project defaults; treat this as screening, not final performance."
+}

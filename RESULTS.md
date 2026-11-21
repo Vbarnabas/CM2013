@@ -250,6 +250,22 @@ Training without onset windows gave within-subject 0.777 ± 0.051 and new-subjec
 
 To reproduce: run setup and real-data loading, then **Stage 2: drop onset transition windows**. `ONSET_SUBJECTS = range(1, 6)` selects S1–S5 and `K = 2` sets the number of dropped windows.
 
+## Additional strict zero-shot check — 2026-11-21
+
+Added sorted relative activation for channels 1–8 plus a combined channels 9–10 feature, then compared it with the original features using LOSO on S1–S10; the held-out subject contributed no training, scaling, or calibration data. Mean subject macro-F1 was 0.154 ± 0.065 for the original features, 0.096 ± 0.020 for the invariant features alone, and 0.152 ± 0.054 combined, so the new feature was not kept.
+
+For S10 specifically, trained on S1–S9 with no RMS calibration or other S10 data; relative MAV macro-F1 was 0.138 versus 0.144 for absolute MAV. Do not keep relative MAV for this zero-shot setting; this is one held-out-subject result.
+
+Repeated the strict no-calibration comparison across S1–S10, training each fold on nine subjects and testing the tenth. Mean subject macro-F1 was 0.162 ± 0.048 for relative MAV vs 0.154 ± 0.065 for absolute MAV; relative MAV improved 6/10 subjects, so the small average gain is inconclusive and is not adopted as a zero-shot default.
+
+Added one signed envelope slope per channel to the 50-feature baseline and repeated strict no-calibration LOSO on S1–S10. Mean subject macro-F1 rose from 0.154 ± 0.065 to 0.160 ± 0.067 (7/10 subjects improved); the small gain is exploratory and not adopted as a default.
+
+With per-channel RMS calibration from repetitions 1–2, compared adding per-channel peak rise or half-height width in 200 ms windows; scored repetitions 3–10 under LOSO on S1–S10. Peak rise changed mean macro-F1 from 0.192 ± 0.063 to 0.190 ± 0.062 (5/10 improved); peak width gave 0.198 ± 0.061 (7/10 improved), but 58–67% of width estimates touched a window edge. Keep peak width exploratory; do not adopt either feature yet.
+
+Matched LOSO ablation of baseline, slope, peak width, and both together under the same RMS-calibrated S1–S10 setup. Mean macro-F1 was 0.192, 0.192, 0.198, and 0.193 respectively; width alone showed a small gain, while combining both added little. Keep the width result exploratory because most estimates touched a window edge; retain the current model pending broader validation.
+
+S11 zero-shot test (trained on S1–S10): macro-F1 baseline 0.167, slope 0.169, width 0.159, both 0.176. Peak width alone was not retained.
+
 ## Who did what
 
 | Iteration | Who | Modules / tasks owned | Reviewed by |

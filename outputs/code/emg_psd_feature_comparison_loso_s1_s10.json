@@ -1,0 +1,81 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S10",
+  "window_ms": 200,
+  "step_ms": 150,
+  "scoring_windows": 21802,
+  "calibration": "per-channel RMS from repetitions 1-2; score repetitions 3-10",
+  "validation": "LeaveOneGroupOut by subject; same folds for all three feature sets",
+  "features": {
+    "original_50_relative_MAV": "Original per-channel MAV, RMS, waveform length, variance, mean-frequency; MAV replaced with within-window relative channel shares.",
+    "welch_PSD_bandpower_50": "Summed Welch PSD in five 10-Hz bands per channel (0-10 through 40-50 Hz).",
+    "combined_100": "Concatenation of original 50 and PSD 50 features."
+  },
+  "classifier": "supplied balanced 200-tree random forest, seed 0",
+  "results": {
+    "original_50_relative_MAV": {
+      "pooled_macro_f1": 0.20090823462654497,
+      "mean_subject_macro_f1": 0.19246625780389065,
+      "sd_subject_macro_f1": 0.06325908548278315,
+      "subject_macro_f1_range": [
+        0.08453560780760354,
+        0.31279356139059905
+      ],
+      "per_subject_macro_f1": {
+        "S1": 0.31279356139059905,
+        "S10": 0.1915945557220885,
+        "S2": 0.08453560780760354,
+        "S3": 0.18974117157124157,
+        "S4": 0.20491506984569863,
+        "S5": 0.19275542507994825,
+        "S6": 0.15697813330425378,
+        "S7": 0.10618973743514198,
+        "S8": 0.2421103118145804,
+        "S9": 0.24304900406775062
+      }
+    },
+    "welch_PSD_bandpower_50": {
+      "pooled_macro_f1": 0.16929265161000592,
+      "mean_subject_macro_f1": 0.1638430738173614,
+      "sd_subject_macro_f1": 0.05151520553152347,
+      "subject_macro_f1_range": [
+        0.07009609944001606,
+        0.24918219404535183
+      ],
+      "per_subject_macro_f1": {
+        "S1": 0.24918219404535183,
+        "S10": 0.18068141897721082,
+        "S2": 0.07009609944001606,
+        "S3": 0.17043529373244803,
+        "S4": 0.18482066347133483,
+        "S5": 0.17414834471713803,
+        "S6": 0.11552009293572214,
+        "S7": 0.0979076412421689,
+        "S8": 0.21517276740298866,
+        "S9": 0.1804662222092348
+      }
+    },
+    "combined_100": {
+      "pooled_macro_f1": 0.19558370497649183,
+      "mean_subject_macro_f1": 0.1889705893608957,
+      "sd_subject_macro_f1": 0.05968895074000973,
+      "subject_macro_f1_range": [
+        0.07701457995342448,
+        0.29185730825268236
+      ],
+      "per_subject_macro_f1": {
+        "S1": 0.29185730825268236,
+        "S10": 0.190052412426339,
+        "S2": 0.07701457995342448,
+        "S3": 0.20123956587483804,
+        "S4": 0.20667640455697422,
+        "S5": 0.1953571950002052,
+        "S6": 0.14718887936824815,
+        "S7": 0.11141512820100119,
+        "S8": 0.24166969615577238,
+        "S9": 0.22723472381947205
+      }
+    }
+  },
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_psd_feature_comparison_loso_s1_s10.png",
+  "note": "PSD is estimated from the provided rectified low-pass envelope, not raw bipolar EMG; 200 ms windows have coarse 5 Hz frequency resolution."
+}

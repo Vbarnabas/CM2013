@@ -1,0 +1,555 @@
+{
+  "dataset": "Ninapro DB1 E1; S1-S9 train, S10 test",
+  "protocol": "Strict zero-shot for S10: no S10 samples, labels, or statistics used for training, scaling, feature selection, or calibration. Repetitions 1-2 excluded for every subject; train and score on repetitions 3-10.",
+  "windowing": "Supplied EMG track defaults: 200 ms window, 150 ms step, 10-channel rectified low-pass envelope.",
+  "normalisation": "None; notably no S10 RMS calibration.",
+  "features": "Both versions use 50 features. Relative version replaces each channel's MAV with its MAV divided by total MAV across 10 channels in the same window; other 40 features unchanged.",
+  "classifier": "Supplied balanced 200-tree random forest; seed 0.",
+  "n_train_windows": 19601,
+  "n_test_windows": 2201,
+  "test_subject": "S10",
+  "class_labels": [
+    "g01",
+    "g02",
+    "g03",
+    "g04",
+    "g05",
+    "g06",
+    "g07",
+    "g08",
+    "g09",
+    "g10",
+    "g11",
+    "g12"
+  ],
+  "results": {
+    "absolute_mav": {
+      "accuracy": 0.16992276238073603,
+      "macro_f1": 0.14414129952275764,
+      "balanced_accuracy": 0.15505720386260224,
+      "cohens_kappa": 0.08983115182031409,
+      "per_gesture": {
+        "g01": {
+          "precision": 0.65,
+          "recall": 0.5909090909090909,
+          "f1-score": 0.6190476190476191,
+          "support": 198.0
+        },
+        "g02": {
+          "precision": 0.3480392156862745,
+          "recall": 0.3302325581395349,
+          "f1-score": 0.33890214797136037,
+          "support": 215.0
+        },
+        "g03": {
+          "precision": 0.14444444444444443,
+          "recall": 0.40625,
+          "f1-score": 0.21311475409836064,
+          "support": 224.0
+        },
+        "g04": {
+          "precision": 0.061224489795918366,
+          "recall": 0.0335195530726257,
+          "f1-score": 0.04332129963898917,
+          "support": 179.0
+        },
+        "g05": {
+          "precision": 0.034013605442176874,
+          "recall": 0.037037037037037035,
+          "f1-score": 0.03546099290780142,
+          "support": 135.0
+        },
+        "g06": {
+          "precision": 0.04854368932038835,
+          "recall": 0.029411764705882353,
+          "f1-score": 0.03663003663003663,
+          "support": 170.0
+        },
+        "g07": {
+          "precision": 0.0136986301369863,
+          "recall": 0.00510204081632653,
+          "f1-score": 0.007434944237918215,
+          "support": 196.0
+        },
+        "g08": {
+          "precision": 0.1444866920152091,
+          "recall": 0.20105820105820105,
+          "f1-score": 0.168141592920354,
+          "support": 189.0
+        },
+        "g09": {
+          "precision": 0.12857142857142856,
+          "recall": 0.1,
+          "f1-score": 0.1125,
+          "support": 180.0
+        },
+        "g10": {
+          "precision": 0.08490566037735849,
+          "recall": 0.05084745762711865,
+          "f1-score": 0.0636042402826855,
+          "support": 177.0
+        },
+        "g11": {
+          "precision": 0.028735632183908046,
+          "recall": 0.030864197530864196,
+          "f1-score": 0.02976190476190476,
+          "support": 162.0
+        },
+        "g12": {
+          "precision": 0.0963855421686747,
+          "recall": 0.045454545454545456,
+          "f1-score": 0.06177606177606178,
+          "support": 176.0
+        },
+        "accuracy": 0.16992276238073603,
+        "macro avg": {
+          "precision": 0.148587419178564,
+          "recall": 0.15505720386260224,
+          "f1-score": 0.14414129952275764,
+          "support": 2201.0
+        },
+        "weighted avg": {
+          "precision": 0.15877807255047122,
+          "recall": 0.16992276238073603,
+          "f1-score": 0.15555653081098222,
+          "support": 2201.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          117,
+          4,
+          14,
+          5,
+          1,
+          0,
+          0,
+          1,
+          2,
+          7,
+          15,
+          32
+        ],
+        [
+          23,
+          71,
+          49,
+          0,
+          0,
+          0,
+          0,
+          2,
+          20,
+          34,
+          9,
+          7
+        ],
+        [
+          2,
+          2,
+          91,
+          0,
+          6,
+          43,
+          1,
+          16,
+          60,
+          0,
+          2,
+          1
+        ],
+        [
+          7,
+          46,
+          58,
+          6,
+          0,
+          19,
+          23,
+          1,
+          9,
+          6,
+          3,
+          1
+        ],
+        [
+          14,
+          18,
+          57,
+          0,
+          5,
+          3,
+          23,
+          6,
+          8,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          6,
+          27,
+          1,
+          9,
+          5,
+          4,
+          92,
+          23,
+          0,
+          3,
+          0
+        ],
+        [
+          3,
+          17,
+          118,
+          1,
+          12,
+          5,
+          1,
+          32,
+          0,
+          0,
+          1,
+          6
+        ],
+        [
+          1,
+          1,
+          80,
+          0,
+          19,
+          13,
+          7,
+          38,
+          0,
+          18,
+          8,
+          4
+        ],
+        [
+          1,
+          26,
+          58,
+          6,
+          5,
+          2,
+          14,
+          3,
+          18,
+          14,
+          25,
+          8
+        ],
+        [
+          0,
+          3,
+          29,
+          55,
+          3,
+          12,
+          0,
+          3,
+          0,
+          9,
+          62,
+          1
+        ],
+        [
+          12,
+          10,
+          25,
+          24,
+          33,
+          1,
+          0,
+          23,
+          0,
+          14,
+          5,
+          15
+        ],
+        [
+          0,
+          0,
+          24,
+          0,
+          54,
+          0,
+          0,
+          46,
+          0,
+          3,
+          41,
+          8
+        ]
+      ]
+    },
+    "relative_mav": {
+      "accuracy": 0.16855974557019537,
+      "macro_f1": 0.13804203275715163,
+      "balanced_accuracy": 0.1539468928979982,
+      "cohens_kappa": 0.08882004228071527,
+      "per_gesture": {
+        "g01": {
+          "precision": 0.5275229357798165,
+          "recall": 0.5808080808080808,
+          "f1-score": 0.5528846153846154,
+          "support": 198.0
+        },
+        "g02": {
+          "precision": 0.3192488262910798,
+          "recall": 0.31627906976744186,
+          "f1-score": 0.3177570093457944,
+          "support": 215.0
+        },
+        "g03": {
+          "precision": 0.1482758620689655,
+          "recall": 0.38392857142857145,
+          "f1-score": 0.21393034825870647,
+          "support": 224.0
+        },
+        "g04": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 179.0
+        },
+        "g05": {
+          "precision": 0.016483516483516484,
+          "recall": 0.022222222222222223,
+          "f1-score": 0.01892744479495268,
+          "support": 135.0
+        },
+        "g06": {
+          "precision": 0.09090909090909091,
+          "recall": 0.052941176470588235,
+          "f1-score": 0.06691449814126393,
+          "support": 170.0
+        },
+        "g07": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 196.0
+        },
+        "g08": {
+          "precision": 0.18382352941176472,
+          "recall": 0.26455026455026454,
+          "f1-score": 0.21691973969631237,
+          "support": 189.0
+        },
+        "g09": {
+          "precision": 0.1791044776119403,
+          "recall": 0.13333333333333333,
+          "f1-score": 0.15286624203821655,
+          "support": 180.0
+        },
+        "g10": {
+          "precision": 0.02040816326530612,
+          "recall": 0.011299435028248588,
+          "f1-score": 0.014545454545454545,
+          "support": 177.0
+        },
+        "g11": {
+          "precision": 0.03205128205128205,
+          "recall": 0.030864197530864196,
+          "f1-score": 0.031446540880503145,
+          "support": 162.0
+        },
+        "g12": {
+          "precision": 0.1125,
+          "recall": 0.05113636363636364,
+          "f1-score": 0.0703125,
+          "support": 176.0
+        },
+        "accuracy": 0.16855974557019537,
+        "macro avg": {
+          "precision": 0.1358606403227302,
+          "recall": 0.1539468928979982,
+          "f1-score": 0.13804203275715163,
+          "support": 2201.0
+        },
+        "weighted avg": {
+          "precision": 0.14519202991344565,
+          "recall": 0.16855974557019537,
+          "f1-score": 0.14911295685754308,
+          "support": 2201.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          115,
+          6,
+          14,
+          7,
+          1,
+          0,
+          0,
+          2,
+          1,
+          10,
+          9,
+          33
+        ],
+        [
+          47,
+          68,
+          42,
+          1,
+          0,
+          0,
+          0,
+          6,
+          6,
+          26,
+          10,
+          9
+        ],
+        [
+          1,
+          6,
+          86,
+          0,
+          15,
+          38,
+          0,
+          16,
+          61,
+          0,
+          0,
+          1
+        ],
+        [
+          10,
+          71,
+          43,
+          0,
+          0,
+          7,
+          17,
+          1,
+          11,
+          15,
+          3,
+          1
+        ],
+        [
+          29,
+          15,
+          43,
+          0,
+          3,
+          2,
+          28,
+          9,
+          6,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          6,
+          27,
+          1,
+          6,
+          9,
+          3,
+          88,
+          24,
+          1,
+          4,
+          0
+        ],
+        [
+          6,
+          18,
+          104,
+          1,
+          10,
+          4,
+          0,
+          46,
+          0,
+          0,
+          2,
+          5
+        ],
+        [
+          0,
+          1,
+          74,
+          0,
+          13,
+          12,
+          6,
+          50,
+          1,
+          20,
+          8,
+          4
+        ],
+        [
+          1,
+          7,
+          70,
+          4,
+          11,
+          2,
+          16,
+          7,
+          24,
+          9,
+          25,
+          4
+        ],
+        [
+          0,
+          1,
+          30,
+          56,
+          4,
+          24,
+          0,
+          2,
+          0,
+          2,
+          54,
+          4
+        ],
+        [
+          8,
+          14,
+          25,
+          29,
+          37,
+          0,
+          0,
+          22,
+          0,
+          12,
+          5,
+          10
+        ],
+        [
+          0,
+          0,
+          22,
+          0,
+          82,
+          1,
+          0,
+          23,
+          0,
+          3,
+          36,
+          9
+        ]
+      ]
+    }
+  },
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_relative_mav_zero_shot_s10_confusion.png",
+  "caution": "Single held-out subject; exploratory result, not a general estimate. This zero-shot protocol is not directly comparable to the earlier calibrated relative-MAV test."
+}

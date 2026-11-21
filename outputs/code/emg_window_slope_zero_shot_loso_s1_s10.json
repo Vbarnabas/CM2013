@@ -1,0 +1,536 @@
+{
+  "dataset": "Ninapro DB1 E1, S1-S10 only",
+  "protocol": "Strict zero-shot LOSO; each fold trains on nine subjects and scores the tenth. Held-out subject contributes no training examples, calibration, normalization/scaling statistics, feature selection, or tuning. Repetitions 1-2 excluded for all subjects; repetitions 3-10 scored.",
+  "windowing": "Supplied EMG track defaults: 200 ms windows, 150 ms step; rectified low-pass envelope at 100 Hz.",
+  "normalisation": "No per-subject RMS calibration or test-subject fitted statistics. The supplied model's scaler is fitted on training-fold features only.",
+  "transition_feature": "Ten signed least-squares linear slopes, one per channel per 200 ms window, in envelope amplitude/second. Captures whether each channel is rising or falling within the window. No filtering, squaring, moving average, or fiducial detector added.",
+  "comparison": "Same windows, labels, balanced random forest (200 trees, seed 0), and LOSO folds. Baseline uses existing 50 per-channel features. Candidate adds 10 slopes, for 60 total; no other feature changes.",
+  "n_windows_per_subject": {
+    "S1": 1883,
+    "S2": 2085,
+    "S3": 1909,
+    "S4": 2282,
+    "S5": 2791,
+    "S6": 2442,
+    "S7": 2180,
+    "S8": 1803,
+    "S9": 2226,
+    "S10": 2201
+  },
+  "summary": {
+    "baseline_50": {
+      "mean_subject_macro_f1": 0.1537246660478042,
+      "sd_subject_macro_f1": 0.06473277248871165,
+      "min_subject_macro_f1": 0.05064798751938706,
+      "max_subject_macro_f1": 0.26856207643410035,
+      "pooled_macro_f1": 0.18164175159519966,
+      "subjects_improved_vs_baseline": null,
+      "per_subject": {
+        "S1": {
+          "n_test_windows": 1883,
+          "macro_f1": 0.1845054463330639,
+          "accuracy": 0.21667551779075941,
+          "balanced_accuracy": 0.23093053435357713,
+          "cohens_kappa": 0.14727529060967393
+        },
+        "S10": {
+          "n_test_windows": 2201,
+          "macro_f1": 0.14414129952275764,
+          "accuracy": 0.16992276238073603,
+          "balanced_accuracy": 0.15505720386260224,
+          "cohens_kappa": 0.08983115182031409
+        },
+        "S2": {
+          "n_test_windows": 2085,
+          "macro_f1": 0.0680117592459948,
+          "accuracy": 0.13956834532374102,
+          "balanced_accuracy": 0.13381138724051317,
+          "cohens_kappa": 0.061093000612217674
+        },
+        "S3": {
+          "n_test_windows": 1909,
+          "macro_f1": 0.1909996098249932,
+          "accuracy": 0.214772132006286,
+          "balanced_accuracy": 0.23463110708602533,
+          "cohens_kappa": 0.1495893552121993
+        },
+        "S4": {
+          "n_test_windows": 2282,
+          "macro_f1": 0.2287934175358132,
+          "accuracy": 0.25766871165644173,
+          "balanced_accuracy": 0.26337728918997144,
+          "cohens_kappa": 0.19010996355219534
+        },
+        "S5": {
+          "n_test_windows": 2791,
+          "macro_f1": 0.15747931026410242,
+          "accuracy": 0.20888570404872805,
+          "balanced_accuracy": 0.19436577362481913,
+          "cohens_kappa": 0.13108029528894682
+        },
+        "S6": {
+          "n_test_windows": 2442,
+          "macro_f1": 0.1402166516469928,
+          "accuracy": 0.16625716625716624,
+          "balanced_accuracy": 0.17067999902516895,
+          "cohens_kappa": 0.0928821552421375
+        },
+        "S7": {
+          "n_test_windows": 2180,
+          "macro_f1": 0.05064798751938706,
+          "accuracy": 0.08944954128440367,
+          "balanced_accuracy": 0.07623738804948985,
+          "cohens_kappa": -0.002607246862696311
+        },
+        "S8": {
+          "n_test_windows": 1803,
+          "macro_f1": 0.26856207643410035,
+          "accuracy": 0.29728230726566834,
+          "balanced_accuracy": 0.29655511647511246,
+          "cohens_kappa": 0.23271647939144002
+        },
+        "S9": {
+          "n_test_windows": 2226,
+          "macro_f1": 0.10388910215083652,
+          "accuracy": 0.12668463611859837,
+          "balanced_accuracy": 0.12057365131575161,
+          "cohens_kappa": 0.04360352682670032
+        }
+      },
+      "pooled_confusion_matrix": [
+        [
+          496,
+          312,
+          115,
+          206,
+          82,
+          30,
+          84,
+          34,
+          87,
+          180,
+          145,
+          117
+        ],
+        [
+          188,
+          430,
+          131,
+          132,
+          14,
+          24,
+          75,
+          47,
+          95,
+          253,
+          227,
+          125
+        ],
+        [
+          81,
+          164,
+          496,
+          155,
+          40,
+          73,
+          244,
+          190,
+          93,
+          138,
+          275,
+          104
+        ],
+        [
+          73,
+          122,
+          136,
+          496,
+          53,
+          74,
+          136,
+          180,
+          60,
+          168,
+          93,
+          106
+        ],
+        [
+          170,
+          88,
+          267,
+          124,
+          160,
+          27,
+          180,
+          195,
+          185,
+          114,
+          102,
+          195
+        ],
+        [
+          24,
+          105,
+          182,
+          266,
+          53,
+          173,
+          251,
+          365,
+          118,
+          61,
+          93,
+          112
+        ],
+        [
+          48,
+          206,
+          265,
+          96,
+          183,
+          64,
+          232,
+          95,
+          203,
+          79,
+          191,
+          181
+        ],
+        [
+          51,
+          135,
+          229,
+          76,
+          196,
+          206,
+          114,
+          374,
+          74,
+          131,
+          189,
+          151
+        ],
+        [
+          58,
+          165,
+          174,
+          25,
+          61,
+          65,
+          98,
+          63,
+          147,
+          283,
+          198,
+          304
+        ],
+        [
+          210,
+          214,
+          131,
+          92,
+          31,
+          41,
+          45,
+          161,
+          108,
+          170,
+          462,
+          184
+        ],
+        [
+          79,
+          157,
+          188,
+          26,
+          41,
+          34,
+          28,
+          104,
+          43,
+          303,
+          632,
+          75
+        ],
+        [
+          90,
+          158,
+          130,
+          17,
+          131,
+          15,
+          65,
+          174,
+          196,
+          236,
+          365,
+          267
+        ]
+      ]
+    },
+    "baseline_plus_10_slopes": {
+      "mean_subject_macro_f1": 0.16024261236692042,
+      "sd_subject_macro_f1": 0.06679401915747236,
+      "min_subject_macro_f1": 0.06360555169010514,
+      "max_subject_macro_f1": 0.2780085053391848,
+      "pooled_macro_f1": 0.18635492401044707,
+      "subjects_improved_vs_baseline": 7,
+      "per_subject": {
+        "S1": {
+          "n_test_windows": 1883,
+          "macro_f1": 0.19388207446710967,
+          "accuracy": 0.22942113648433352,
+          "balanced_accuracy": 0.24306408215470984,
+          "cohens_kappa": 0.16066902367897273
+        },
+        "S10": {
+          "n_test_windows": 2201,
+          "macro_f1": 0.14927419346087023,
+          "accuracy": 0.18082689686506134,
+          "balanced_accuracy": 0.16472050796646742,
+          "cohens_kappa": 0.10151529182052155
+        },
+        "S2": {
+          "n_test_windows": 2085,
+          "macro_f1": 0.07609849976437517,
+          "accuracy": 0.14004796163069544,
+          "balanced_accuracy": 0.13488479601261458,
+          "cohens_kappa": 0.06233516456642951
+        },
+        "S3": {
+          "n_test_windows": 1909,
+          "macro_f1": 0.1890077729850358,
+          "accuracy": 0.21581980094290204,
+          "balanced_accuracy": 0.23610669738007437,
+          "cohens_kappa": 0.15105852814295184
+        },
+        "S4": {
+          "n_test_windows": 2282,
+          "macro_f1": 0.2503400308822417,
+          "accuracy": 0.27695004382120947,
+          "balanced_accuracy": 0.28457062999531285,
+          "cohens_kappa": 0.2112825576623817
+        },
+        "S5": {
+          "n_test_windows": 2791,
+          "macro_f1": 0.1635729903539832,
+          "accuracy": 0.21461841633823003,
+          "balanced_accuracy": 0.19950215467202556,
+          "cohens_kappa": 0.13746656872849083
+        },
+        "S6": {
+          "n_test_windows": 2442,
+          "macro_f1": 0.13892761759300618,
+          "accuracy": 0.16175266175266176,
+          "balanced_accuracy": 0.16311832290771153,
+          "cohens_kappa": 0.08795226995935834
+        },
+        "S7": {
+          "n_test_windows": 2180,
+          "macro_f1": 0.06360555169010514,
+          "accuracy": 0.09862385321100918,
+          "balanced_accuracy": 0.08690893412133878,
+          "cohens_kappa": 0.008320596938357405
+        },
+        "S8": {
+          "n_test_windows": 1803,
+          "macro_f1": 0.2780085053391848,
+          "accuracy": 0.30948419301164726,
+          "balanced_accuracy": 0.309321903841593,
+          "cohens_kappa": 0.24589282216859798
+        },
+        "S9": {
+          "n_test_windows": 2226,
+          "macro_f1": 0.09970888713329201,
+          "accuracy": 0.12309074573225516,
+          "balanced_accuracy": 0.11883694893240894,
+          "cohens_kappa": 0.03977575957268087
+        }
+      },
+      "pooled_confusion_matrix": [
+        [
+          524,
+          307,
+          101,
+          196,
+          64,
+          29,
+          95,
+          33,
+          60,
+          191,
+          167,
+          121
+        ],
+        [
+          194,
+          439,
+          88,
+          121,
+          13,
+          39,
+          83,
+          52,
+          63,
+          261,
+          230,
+          158
+        ],
+        [
+          85,
+          153,
+          533,
+          150,
+          47,
+          58,
+          254,
+          194,
+          83,
+          120,
+          258,
+          118
+        ],
+        [
+          85,
+          129,
+          149,
+          471,
+          81,
+          64,
+          157,
+          169,
+          54,
+          134,
+          101,
+          103
+        ],
+        [
+          164,
+          79,
+          271,
+          118,
+          170,
+          30,
+          167,
+          202,
+          155,
+          120,
+          114,
+          217
+        ],
+        [
+          20,
+          98,
+          166,
+          277,
+          47,
+          152,
+          242,
+          415,
+          81,
+          75,
+          96,
+          134
+        ],
+        [
+          48,
+          198,
+          245,
+          118,
+          180,
+          61,
+          256,
+          98,
+          163,
+          63,
+          216,
+          197
+        ],
+        [
+          43,
+          125,
+          218,
+          87,
+          205,
+          188,
+          105,
+          401,
+          74,
+          145,
+          182,
+          153
+        ],
+        [
+          55,
+          165,
+          184,
+          24,
+          63,
+          84,
+          82,
+          79,
+          135,
+          257,
+          213,
+          300
+        ],
+        [
+          201,
+          227,
+          133,
+          78,
+          28,
+          43,
+          51,
+          158,
+          98,
+          199,
+          446,
+          187
+        ],
+        [
+          72,
+          172,
+          176,
+          26,
+          42,
+          47,
+          26,
+          101,
+          36,
+          258,
+          665,
+          89
+        ],
+        [
+          88,
+          178,
+          113,
+          17,
+          147,
+          13,
+          68,
+          169,
+          182,
+          255,
+          352,
+          262
+        ]
+      ]
+    }
+  },
+  "per_subject_macro_f1_delta": {
+    "S1": 0.009376628134045772,
+    "S2": 0.008086740518380375,
+    "S3": -0.001991836839957406,
+    "S4": 0.021546613346428517,
+    "S5": 0.0060936800898807875,
+    "S6": -0.0012890340539866152,
+    "S7": 0.012957564170718076,
+    "S8": 0.009446428905084459,
+    "S9": -0.0041802150175445085,
+    "S10": 0.005132893938112587
+  },
+  "plot": "/Users/marissamaynard/Downloads/CapstoneProj/CM2013/outputs/visuals/emg_window_slope_zero_shot_loso_s1_s10.png",
+  "caution": "Exploratory results on ten development subjects. S23-S27 not loaded or used."
+}
